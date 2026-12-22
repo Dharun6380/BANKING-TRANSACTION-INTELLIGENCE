@@ -1,0 +1,5 @@
+dataset,original_rows,missing_values_after_cleaning,duplicate_rows
+customers,500,0,0
+accounts,750,0,0
+transactions,25028,0,0
+branches,10,0,0

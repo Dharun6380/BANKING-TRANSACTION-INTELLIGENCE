@@ -1,0 +1,11 @@
+branch_id,branch_name,city,state,branch_manager
+B001,Bengaluru Central,Bengaluru,Karnataka,Raj Kumar
+B002,Mumbai Fort,Mumbai,Maharashtra,Priya Shah
+B003,Delhi Connaught,Delhi,Delhi,Amit Verma
+B004,Chennai T Nagar,Chennai,Tamil Nadu,Kavitha Rao
+B005,Hyderabad Central,Hyderabad,Telangana,Arjun Reddy
+B006,Pune Camp,Pune,Maharashtra,Neha Patil
+B007,Kochi Marine Drive,Kochi,Kerala,Anil Menon
+B008,Jaipur City,Jaipur,Rajasthan,Meera Singh
+B009,Kolkata Park Street,Kolkata,West Bengal,Sourav Das
+B010,Ahmedabad CG Road,Ahmedabad,Gujarat,Nisha Patel
