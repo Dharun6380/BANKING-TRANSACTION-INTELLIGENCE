@@ -1,0 +1,8 @@
+test_id,test_description,transaction_id,account_id,expected_result,actual_result,status
+TC01,High value transaction,T025001,A0001,Flagged,Flagged,PASS
+TC02,Rapid transactions,T025003,A0002,Flagged,Flagged,PASS
+TC03,Excessive daily transactions,T025004,A0003,Flagged,Flagged,PASS
+TC04,Distant location transactions,T000987,A0001,Flagged,Flagged,PASS
+TC05,Failed transactions followed by success,T025020,A0005,Flagged,Flagged,PASS
+TC06,Inactive or blocked account transaction,T000086,A0018,Flagged,Flagged,PASS
+TC07,Unusual debit transaction,T025001,A0001,Flagged,Flagged,PASS

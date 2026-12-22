@@ -1,0 +1,1518 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_amount,transaction_type,transaction_location,detection_rule,risk_category,reason
+T000987,A0001,2025-10-31,05:41:11,26996.51,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T025001,A0001,2025-12-20,10:00:00,75000.0,Debit,Bengaluru,R01,Medium Risk,"Transaction amount exceeds Rs. 50,000"
+T025001,A0001,2025-12-20,10:00:00,75000.0,Debit,Bengaluru,R07,Medium Risk,Successful debit exceeds three times its historical average
+T000865,A0002,2025-11-29,06:43:23,12005.6,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016196,A0002,2025-11-11,03:34:38,8548.13,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016650,A0002,2025-12-20,06:34:07,26194.08,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T025003,A0002,2025-12-20,11:05:00,1400.0,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T025004,A0003,2025-12-21,09:00:00,500.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025005,A0003,2025-12-21,09:20:00,510.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025006,A0003,2025-12-21,09:40:00,520.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025007,A0003,2025-12-21,10:00:00,530.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025008,A0003,2025-12-21,10:20:00,540.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025009,A0003,2025-12-21,10:40:00,550.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025010,A0003,2025-12-21,11:00:00,560.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025011,A0003,2025-12-21,11:20:00,570.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025012,A0003,2025-12-21,11:40:00,580.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025013,A0003,2025-12-21,12:00:00,590.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T025014,A0003,2025-12-21,12:20:00,600.0,Debit,Bengaluru,R03,Medium Risk,Account exceeded 10 transactions in one day
+T018544,A0004,2025-11-12,02:15:39,5890.77,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019809,A0004,2025-12-19,14:34:23,20681.96,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T025016,A0004,2025-12-22,12:20:00,2800.0,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010046,A0005,2025-11-03,23:14:57,10660.61,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T025018,A0005,2025-12-23,14:02:00,900.0,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T025019,A0005,2025-12-23,14:04:00,900.0,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T025020,A0005,2025-12-23,14:08:00,900.0,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T025020,A0005,2025-12-23,14:08:00,900.0,Debit,Bengaluru,R05,High Risk,Three consecutive failed transactions followed by success within 30 minutes
+T014411,A0007,2025-12-07,06:29:05,18427.15,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024126,A0008,2025-10-14,16:52:59,18598.93,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012629,A0013,2025-11-01,17:04:30,21673.28,Credit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T012629,A0013,2025-11-01,17:04:30,21673.28,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020732,A0014,2025-10-24,03:51:51,27327.48,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000086,A0018,2025-12-22,01:38:43,17491.47,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001362,A0018,2025-12-04,12:35:03,19496.63,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001442,A0018,2025-12-14,23:44:39,19123.72,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001751,A0018,2025-11-14,08:59:23,12187.9,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001997,A0018,2025-11-10,14:51:05,12041.09,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002195,A0018,2025-10-01,19:37:22,4868.16,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003075,A0018,2025-11-21,03:25:33,2127.2,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004934,A0018,2025-12-30,04:54:47,7016.55,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005497,A0018,2025-10-30,22:40:14,7410.49,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007593,A0018,2025-11-14,11:16:17,6846.79,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008379,A0018,2025-12-05,01:25:33,2244.48,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010377,A0018,2025-10-11,06:43:07,27798.47,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010680,A0018,2025-10-11,06:48:37,5960.42,Credit,Mumbai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T010680,A0018,2025-10-11,06:48:37,5960.42,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010680,A0018,2025-10-11,06:48:37,5960.42,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011610,A0018,2025-10-10,21:09:56,21960.76,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011668,A0018,2025-11-28,01:09:48,5501.14,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012016,A0018,2025-11-02,09:47:14,15181.48,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013693,A0018,2025-11-09,08:40:34,877.65,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015653,A0018,2025-12-17,16:48:38,20056.92,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016043,A0018,2025-11-06,11:49:25,4657.24,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016278,A0018,2025-12-08,14:02:30,11568.23,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016970,A0018,2025-11-07,14:40:56,14096.96,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020435,A0018,2025-11-04,21:48:46,27510.73,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020498,A0018,2025-11-13,23:14:07,19919.16,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021764,A0018,2025-11-27,21:54:05,8435.01,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022919,A0018,2025-10-10,22:34:00,15741.48,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023099,A0018,2025-10-03,09:25:12,14091.1,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023352,A0018,2025-11-10,18:00:12,7647.7,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023644,A0018,2025-10-04,20:56:25,8300.77,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024302,A0018,2025-11-04,23:10:49,3367.8,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024497,A0019,2025-11-17,01:16:44,624.32,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013959,A0023,2025-11-10,01:47:36,28993.87,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017272,A0026,2025-12-22,07:30:42,14205.64,Credit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T021148,A0026,2025-11-09,00:07:26,9826.34,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024916,A0027,2025-12-24,11:04:28,11708.72,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007369,A0029,2025-12-09,08:42:53,7997.54,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000571,A0033,2025-11-28,08:36:42,1965.77,Credit,Kochi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T000571,A0033,2025-11-28,08:36:42,1965.77,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013691,A0033,2025-10-05,17:40:49,9477.17,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024232,A0034,2025-11-11,04:52:36,26435.64,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001866,A0036,2025-12-18,12:54:46,2418.69,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018575,A0040,2025-12-05,07:57:25,17150.87,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018944,A0040,2025-10-19,15:31:24,29476.69,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003187,A0041,2025-12-13,14:13:04,22516.17,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008592,A0041,2025-11-22,16:05:10,17879.93,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000043,A0042,2025-11-15,16:42:00,15176.07,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001505,A0042,2025-12-22,23:26:54,28780.75,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002441,A0042,2025-10-19,10:26:46,5597.07,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005379,A0042,2025-11-16,17:25:30,29962.52,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007950,A0042,2025-10-26,18:01:35,10354.66,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009323,A0042,2025-11-09,09:40:45,24841.69,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009989,A0042,2025-10-02,04:53:29,5037.88,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010651,A0042,2025-11-08,01:07:41,6275.88,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010806,A0042,2025-11-05,17:50:53,24371.12,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010806,A0042,2025-11-05,17:50:53,24371.12,Debit,Hyderabad,R07,Medium Risk,Successful debit exceeds three times its historical average
+T011560,A0042,2025-10-17,20:38:16,26268.72,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011641,A0042,2025-11-05,03:37:52,566.83,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012942,A0042,2025-11-27,14:07:49,2252.86,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013089,A0042,2025-12-19,04:52:31,27850.35,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013568,A0042,2025-11-12,16:41:41,25561.37,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014138,A0042,2025-11-22,14:33:35,23534.91,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015688,A0042,2025-11-28,14:45:31,2073.23,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016432,A0042,2025-10-06,21:30:06,10700.68,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016675,A0042,2025-12-12,09:55:46,7633.88,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016996,A0042,2025-10-16,06:01:53,23643.66,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017431,A0042,2025-12-28,21:48:46,9606.55,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018291,A0042,2025-10-27,08:55:24,268.92,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018542,A0042,2025-12-17,15:47:13,27458.02,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018649,A0042,2025-12-04,12:40:13,9642.19,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020267,A0042,2025-11-28,05:47:28,625.76,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020506,A0042,2025-11-07,20:46:25,18464.05,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020567,A0042,2025-10-13,20:29:52,3390.84,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020619,A0042,2025-11-28,22:04:49,14481.58,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020865,A0042,2025-10-11,20:34:04,3806.35,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020893,A0042,2025-10-16,17:23:10,17153.78,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021462,A0042,2025-12-03,02:18:33,9711.35,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023715,A0042,2025-12-20,09:05:15,20431.81,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015651,A0043,2025-11-17,12:37:18,22623.24,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016953,A0044,2025-12-02,15:50:33,18559.74,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024322,A0045,2025-12-27,04:58:11,18984.42,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003029,A0046,2025-10-26,02:36:53,24096.78,Debit,Bengaluru,R07,Medium Risk,Successful debit exceeds three times its historical average
+T005598,A0054,2025-12-19,09:08:31,14999.1,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024780,A0057,2025-12-24,18:57:20,26824.33,Debit,Kolkata,R07,Medium Risk,Successful debit exceeds three times its historical average
+T000509,A0059,2025-11-30,18:34:53,24735.56,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000706,A0059,2025-11-23,00:08:10,3415.15,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001970,A0059,2025-10-17,20:25:33,11168.83,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002280,A0059,2025-12-15,16:13:18,18541.96,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002326,A0059,2025-10-17,02:38:34,21520.71,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002544,A0059,2025-11-04,16:50:00,11540.17,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003484,A0059,2025-12-07,21:48:20,9251.27,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003795,A0059,2025-12-12,06:06:44,26766.62,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004712,A0059,2025-12-13,04:49:41,28126.88,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009541,A0059,2025-12-10,07:15:26,340.6,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009632,A0059,2025-12-03,08:20:56,5698.53,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010256,A0059,2025-11-27,17:45:03,29030.61,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012407,A0059,2025-12-08,17:49:16,15357.2,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013465,A0059,2025-11-26,15:17:01,24350.73,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013518,A0059,2025-10-03,10:58:49,4433.67,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013545,A0059,2025-12-26,00:58:18,14531.29,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014299,A0059,2025-10-07,22:35:14,16359.03,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015466,A0059,2025-12-13,04:04:33,17720.64,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016670,A0059,2025-10-28,13:22:42,25179.79,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017528,A0059,2025-10-12,23:22:27,27807.49,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018086,A0059,2025-10-13,14:50:13,920.58,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018807,A0059,2025-12-22,11:25:32,15942.96,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018959,A0059,2025-11-01,16:02:43,5519.41,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019270,A0059,2025-11-19,20:09:16,14027.33,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019502,A0059,2025-10-18,07:04:16,8655.12,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019624,A0059,2025-11-05,23:58:11,26441.84,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020722,A0059,2025-11-28,20:53:16,25148.6,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021281,A0059,2025-12-16,19:04:37,17017.84,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021625,A0059,2025-12-11,01:13:28,11885.32,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021839,A0059,2025-12-28,21:32:36,2964.51,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001678,A0067,2025-11-13,02:28:12,16868.91,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020494,A0067,2025-11-13,02:18:05,13195.15,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T020494,A0067,2025-11-13,02:18:05,13195.15,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009218,A0068,2025-12-21,14:39:11,23625.36,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020887,A0069,2025-11-13,18:26:44,15229.79,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000955,A0070,2025-12-24,12:56:13,21370.94,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008015,A0071,2025-12-27,16:50:40,12313.31,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005913,A0072,2025-11-24,03:11:35,24420.29,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004074,A0076,2025-11-17,09:24:58,29851.26,Debit,Jaipur,R07,Medium Risk,Successful debit exceeds three times its historical average
+T008883,A0076,2025-11-08,15:57:18,21473.56,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T018738,A0076,2025-10-04,02:19:09,3321.29,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009280,A0078,2025-12-06,22:15:01,3753.55,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003071,A0079,2025-10-31,06:55:01,14164.48,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014951,A0079,2025-12-19,14:09:03,5727.61,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008661,A0081,2025-11-03,11:11:05,29604.16,Credit,Mumbai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T002218,A0083,2025-11-21,13:46:38,7547.42,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004217,A0084,2025-11-20,15:55:15,28535.98,Debit,Delhi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T023427,A0084,2025-11-04,23:20:51,21101.08,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T001568,A0090,2025-10-04,10:00:13,5402.01,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010477,A0092,2025-10-11,14:52:26,1564.25,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017766,A0092,2025-10-04,11:35:19,15840.47,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009719,A0094,2025-11-04,02:42:38,2866.16,Debit,Ahmedabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T009719,A0094,2025-11-04,02:42:38,2866.16,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017173,A0095,2025-11-29,02:32:14,14440.88,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008938,A0098,2025-11-12,14:38:28,26566.18,Debit,Bengaluru,R07,Medium Risk,Successful debit exceeds three times its historical average
+T003880,A0100,2025-12-18,17:14:25,25553.67,Debit,Chennai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T003880,A0100,2025-12-18,17:14:25,25553.67,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008520,A0101,2025-12-18,06:34:37,20936.14,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002526,A0104,2025-10-13,16:41:53,21586.17,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001591,A0105,2025-11-08,02:34:51,26084.01,Debit,Jaipur,R07,Medium Risk,Successful debit exceeds three times its historical average
+T007188,A0106,2025-12-15,15:47:44,11261.08,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011262,A0106,2025-11-17,15:52:29,5018.07,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T011262,A0106,2025-11-17,15:52:29,5018.07,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016777,A0108,2025-11-29,09:53:57,7552.78,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T006260,A0109,2025-12-02,14:38:16,13369.32,Debit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T020947,A0113,2025-11-11,06:11:01,11748.45,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010408,A0115,2025-11-09,11:02:02,5753.62,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007958,A0116,2025-12-05,02:40:57,24698.69,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015507,A0116,2025-11-02,19:31:48,2129.93,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T015507,A0116,2025-11-02,19:31:48,2129.93,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001433,A0118,2025-12-17,03:45:39,19403.65,Credit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T001433,A0118,2025-12-17,03:45:39,19403.65,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014874,A0118,2025-10-17,14:31:42,25198.05,Debit,Pune,R07,Medium Risk,Successful debit exceeds three times its historical average
+T002244,A0122,2025-10-24,21:00:24,29478.03,Debit,Delhi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T020724,A0123,2025-11-05,07:17:00,7287.5,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001331,A0126,2025-12-30,06:45:42,28283.1,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001968,A0126,2025-12-05,01:58:34,23521.07,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004898,A0126,2025-11-23,11:03:22,21806.63,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005551,A0126,2025-12-23,14:30:29,23770.5,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006123,A0126,2025-10-05,21:27:56,11243.17,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006889,A0126,2025-12-09,18:44:43,10867.72,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007542,A0126,2025-11-24,14:29:38,23877.39,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007568,A0126,2025-12-09,03:27:29,1243.34,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008368,A0126,2025-11-19,19:53:38,1897.79,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008490,A0126,2025-11-30,15:58:46,14102.88,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009220,A0126,2025-12-21,23:59:16,5745.6,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009720,A0126,2025-11-15,20:21:06,24456.46,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010283,A0126,2025-12-29,16:17:01,23462.98,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010434,A0126,2025-11-29,00:54:15,21688.77,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010492,A0126,2025-12-12,19:57:37,24637.63,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010778,A0126,2025-12-31,22:35:49,26420.13,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013172,A0126,2025-12-31,19:06:53,15681.44,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013373,A0126,2025-10-18,11:55:17,7142.47,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014049,A0126,2025-12-09,08:18:54,20816.9,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014746,A0126,2025-10-29,01:48:44,18613.91,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015452,A0126,2025-12-16,20:17:33,15986.43,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015819,A0126,2025-12-04,21:57:58,15359.08,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017963,A0126,2025-12-12,22:05:05,18737.63,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019223,A0126,2025-10-01,20:30:34,28203.11,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019762,A0126,2025-11-20,22:20:45,797.0,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019793,A0126,2025-10-25,06:05:47,24181.7,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020173,A0126,2025-10-23,05:35:02,8345.72,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020333,A0126,2025-10-10,13:38:39,20698.03,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021581,A0126,2025-10-20,21:46:33,4564.23,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022592,A0126,2025-10-13,03:45:31,13017.62,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022842,A0126,2025-11-18,15:44:35,7222.44,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023051,A0126,2025-11-25,20:45:44,19029.37,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023079,A0126,2025-12-20,14:40:02,3311.22,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023145,A0126,2025-10-04,19:00:58,29556.75,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023700,A0126,2025-12-23,00:04:44,8884.76,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024599,A0126,2025-10-17,00:15:08,7202.08,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000299,A0130,2025-12-01,21:09:54,10726.2,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000879,A0130,2025-12-10,13:32:14,14854.16,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001690,A0130,2025-12-07,23:34:18,16193.38,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001772,A0130,2025-10-01,06:43:30,4331.92,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001872,A0130,2025-10-08,16:15:59,8637.97,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002062,A0130,2025-10-12,08:13:53,10391.37,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002167,A0130,2025-10-21,18:24:32,29973.91,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002752,A0130,2025-12-19,13:21:21,1087.21,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004042,A0130,2025-11-28,13:24:55,8091.41,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006575,A0130,2025-11-09,22:51:26,17953.34,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008650,A0130,2025-12-24,14:49:29,12224.32,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009042,A0130,2025-12-11,11:52:57,24523.3,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011306,A0130,2025-10-07,02:49:54,911.77,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011383,A0130,2025-10-20,16:22:49,11078.3,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011624,A0130,2025-12-26,11:38:26,27949.83,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013301,A0130,2025-10-07,03:29:13,16487.51,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013301,A0130,2025-10-07,03:29:13,16487.51,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015547,A0130,2025-12-01,01:07:53,15289.46,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015792,A0130,2025-12-06,19:19:11,29970.04,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016483,A0130,2025-10-01,05:31:06,10503.79,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017172,A0130,2025-10-24,15:49:45,28387.45,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018097,A0130,2025-11-10,01:16:24,13693.85,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018118,A0130,2025-10-29,18:27:07,7812.87,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019302,A0130,2025-11-02,04:28:43,1707.34,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020598,A0130,2025-10-08,17:14:09,5808.94,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020598,A0130,2025-10-08,17:14:09,5808.94,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021298,A0130,2025-10-13,05:57:49,8835.83,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021618,A0130,2025-11-11,19:48:39,19729.95,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022105,A0130,2025-11-14,23:46:15,25960.94,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022452,A0130,2025-12-29,04:05:18,27153.19,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022710,A0130,2025-12-04,12:24:34,3298.49,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023015,A0130,2025-10-05,19:05:18,27477.89,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023804,A0130,2025-12-05,00:37:46,10662.75,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013066,A0131,2025-11-17,00:55:43,13285.23,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008521,A0135,2025-10-18,20:09:16,7174.09,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T006474,A0136,2025-11-05,23:04:46,20702.93,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009523,A0139,2025-11-28,01:17:55,5311.61,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018853,A0139,2025-10-28,18:43:42,10477.68,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004047,A0144,2025-10-11,13:22:14,17671.45,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004238,A0146,2025-11-10,02:33:45,2649.61,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022699,A0148,2025-11-24,15:33:35,2329.92,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022498,A0152,2025-12-03,19:22:25,20041.31,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T022498,A0152,2025-12-03,19:22:25,20041.31,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022884,A0153,2025-11-24,00:39:57,2738.62,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024094,A0158,2025-10-25,06:29:47,27123.63,Debit,Pune,R07,Medium Risk,Successful debit exceeds three times its historical average
+T013282,A0165,2025-11-16,17:46:19,15790.15,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000067,A0167,2025-11-21,19:28:41,27620.98,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000188,A0167,2025-11-07,17:16:38,8619.58,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000515,A0167,2025-12-25,22:47:20,11886.5,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001357,A0167,2025-10-15,03:46:07,15710.39,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002379,A0167,2025-11-26,02:33:32,20317.36,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004338,A0167,2025-12-17,16:22:08,7782.6,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004464,A0167,2025-11-12,18:16:16,4165.95,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007031,A0167,2025-12-30,05:32:11,28636.22,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007311,A0167,2025-10-10,18:56:23,29076.07,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008021,A0167,2025-11-20,13:54:28,26216.59,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009115,A0167,2025-10-27,19:56:31,27751.86,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009588,A0167,2025-11-15,04:23:28,14824.12,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009612,A0167,2025-10-28,22:45:31,29045.26,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009851,A0167,2025-11-19,05:09:17,304.68,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010039,A0167,2025-10-21,11:53:36,4869.94,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011403,A0167,2025-12-10,17:00:44,15202.15,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012354,A0167,2025-12-28,08:08:42,8133.1,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012451,A0167,2025-10-30,23:34:18,8761.18,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013435,A0167,2025-10-29,13:57:02,25833.9,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014346,A0167,2025-10-21,23:51:35,14915.58,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015579,A0167,2025-11-24,22:23:40,18197.43,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015990,A0167,2025-12-25,02:57:03,12421.81,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016200,A0167,2025-11-02,20:26:59,1945.92,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016561,A0167,2025-10-03,05:14:41,14964.75,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017644,A0167,2025-11-27,15:46:07,1859.41,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017858,A0167,2025-12-25,06:16:44,29397.63,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018077,A0167,2025-12-22,12:13:21,19010.7,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018689,A0167,2025-11-01,09:12:15,3861.26,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020023,A0167,2025-12-08,13:54:22,3423.42,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020284,A0167,2025-11-25,09:35:49,29310.48,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020757,A0167,2025-12-22,02:41:24,28010.53,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022684,A0167,2025-12-23,18:45:28,22301.65,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022830,A0167,2025-11-17,10:34:46,4208.84,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023350,A0167,2025-11-03,23:04:25,28405.71,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023636,A0167,2025-11-11,09:17:08,12260.97,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024052,A0167,2025-12-16,20:52:01,16921.87,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022002,A0170,2025-12-29,04:26:17,19142.92,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017662,A0176,2025-11-16,18:39:04,14034.33,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023900,A0176,2025-12-17,15:28:04,4957.85,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001600,A0179,2025-11-12,17:36:16,1757.58,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001897,A0179,2025-10-01,03:19:06,25600.64,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003016,A0179,2025-10-24,11:34:44,21362.64,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003170,A0179,2025-10-14,16:14:13,24919.05,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004856,A0179,2025-11-16,23:16:03,27004.24,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006437,A0179,2025-12-05,16:20:00,25926.73,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006543,A0179,2025-11-02,02:48:41,21675.38,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007442,A0179,2025-11-02,15:41:51,26842.82,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008805,A0179,2025-12-27,08:26:06,14396.87,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009196,A0179,2025-11-15,16:04:58,14271.57,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009458,A0179,2025-11-21,05:53:52,9319.28,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009943,A0179,2025-12-17,16:53:35,9216.89,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011079,A0179,2025-11-29,10:15:18,2474.35,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011204,A0179,2025-10-06,21:31:47,808.46,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011336,A0179,2025-11-18,16:33:13,27844.11,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011459,A0179,2025-10-22,22:56:35,16623.69,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012577,A0179,2025-12-10,03:55:32,5117.01,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015054,A0179,2025-12-14,17:47:08,20928.86,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016386,A0179,2025-11-11,05:30:41,19252.15,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016810,A0179,2025-12-08,09:59:44,22166.42,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017234,A0179,2025-11-19,20:50:07,18071.95,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017710,A0179,2025-10-08,12:12:10,11387.01,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017872,A0179,2025-11-11,06:59:42,14275.66,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018435,A0179,2025-11-17,09:47:33,9619.46,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020427,A0179,2025-11-16,16:45:27,9455.86,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020837,A0179,2025-11-14,06:40:05,11249.6,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020945,A0179,2025-11-01,16:30:19,16354.7,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021197,A0179,2025-10-27,03:30:17,16282.66,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021251,A0179,2025-12-17,17:28:44,25110.94,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T021251,A0179,2025-12-17,17:28:44,25110.94,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021544,A0179,2025-12-03,17:54:23,3245.72,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021835,A0179,2025-12-05,09:21:42,26964.04,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022422,A0179,2025-10-25,04:22:56,19484.64,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022948,A0179,2025-10-21,11:21:27,1746.82,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023060,A0179,2025-10-10,18:53:16,15136.76,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024608,A0179,2025-12-02,20:29:54,4952.14,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024618,A0179,2025-12-02,14:32:04,29917.12,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015011,A0185,2025-10-01,04:48:48,23922.5,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T015011,A0185,2025-10-01,04:48:48,23922.5,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019311,A0186,2025-12-12,08:17:42,23201.35,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T019311,A0186,2025-12-12,08:17:42,23201.35,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000727,A0189,2025-12-04,01:44:17,1662.56,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005377,A0190,2025-11-13,02:05:36,27957.08,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T012505,A0190,2025-10-25,21:55:48,24925.62,Debit,Bengaluru,R07,Medium Risk,Successful debit exceeds three times its historical average
+T021155,A0190,2025-11-14,13:18:32,29826.37,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024231,A0190,2025-10-16,22:34:43,18114.07,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T001764,A0192,2025-11-06,21:47:29,29335.56,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014214,A0192,2025-11-06,21:30:19,4092.12,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004111,A0193,2025-11-06,22:42:39,25653.83,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000315,A0197,2025-11-21,16:56:32,11290.23,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007170,A0200,2025-12-04,00:27:45,13361.96,Credit,Ahmedabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T007170,A0200,2025-12-04,00:27:45,13361.96,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011125,A0202,2025-12-21,03:30:28,21935.06,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T021318,A0206,2025-11-22,08:12:42,22676.23,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023531,A0206,2025-11-21,01:06:21,27900.28,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010412,A0210,2025-10-14,11:07:29,13351.23,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011034,A0211,2025-10-26,13:19:55,5648.36,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022796,A0211,2025-11-18,05:45:07,16144.16,Debit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T022796,A0211,2025-11-18,05:45:07,16144.16,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011029,A0214,2025-12-05,11:28:57,18334.17,Debit,Ahmedabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T011029,A0214,2025-12-05,11:28:57,18334.17,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017849,A0216,2025-10-06,02:38:47,245.52,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004693,A0227,2025-12-22,08:50:43,27284.41,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001161,A0229,2025-12-01,11:09:34,10749.45,Debit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T001161,A0229,2025-12-01,11:09:34,10749.45,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008034,A0229,2025-12-19,18:16:33,12729.16,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014321,A0231,2025-10-13,13:45:51,24577.07,Debit,Chennai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T014895,A0231,2025-11-20,19:14:41,19654.51,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015114,A0232,2025-11-19,15:30:15,17133.99,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024025,A0232,2025-11-12,18:44:12,26626.94,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017516,A0233,2025-11-16,15:28:05,22494.75,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008352,A0235,2025-10-19,07:30:26,27642.68,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013912,A0236,2025-12-22,09:35:08,7955.42,Debit,Jaipur,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T013912,A0236,2025-12-22,09:35:08,7955.42,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011851,A0240,2025-12-30,13:06:50,21049.05,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000138,A0247,2025-10-15,14:37:36,22989.35,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000413,A0247,2025-10-24,15:03:38,22622.25,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001402,A0247,2025-11-21,16:46:56,6904.57,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001777,A0247,2025-10-09,17:55:25,12648.59,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002618,A0247,2025-10-27,23:31:07,28508.88,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002741,A0247,2025-12-12,05:31:16,7590.91,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004183,A0247,2025-10-06,05:27:07,21986.9,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005079,A0247,2025-10-24,02:51:17,6764.61,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005207,A0247,2025-12-11,05:52:55,20013.67,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005268,A0247,2025-12-22,16:29:18,24287.93,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006255,A0247,2025-10-22,23:49:20,693.17,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006556,A0247,2025-12-17,14:58:51,28647.21,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006871,A0247,2025-11-30,19:47:33,18639.41,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007080,A0247,2025-10-06,06:55:32,24012.81,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008277,A0247,2025-12-14,19:30:08,18926.0,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008876,A0247,2025-10-10,22:58:39,1608.13,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012229,A0247,2025-11-27,16:44:11,18059.55,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012257,A0247,2025-12-14,09:36:28,11700.02,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012302,A0247,2025-11-10,02:19:38,4409.02,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012663,A0247,2025-11-07,01:03:02,5798.67,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013676,A0247,2025-12-10,06:31:25,1890.57,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017418,A0247,2025-11-23,10:15:38,1779.87,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017646,A0247,2025-10-02,06:44:46,6240.29,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019023,A0247,2025-11-25,01:48:20,9375.65,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019148,A0247,2025-11-08,10:24:05,7397.51,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020411,A0247,2025-12-30,22:46:46,27086.09,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022194,A0247,2025-12-27,00:19:31,27777.67,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023244,A0247,2025-11-05,10:03:54,22159.64,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023507,A0247,2025-10-28,14:05:14,21501.19,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023782,A0247,2025-12-19,16:18:17,11290.57,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024951,A0247,2025-10-30,18:53:57,12143.43,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009171,A0248,2025-12-14,19:36:57,18473.68,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T009171,A0248,2025-12-14,19:36:57,18473.68,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002989,A0249,2025-11-16,05:40:36,18081.16,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002641,A0251,2025-12-29,18:14:08,2255.85,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003166,A0251,2025-11-20,05:30:40,10156.69,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003640,A0251,2025-11-25,21:59:32,20844.89,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008016,A0251,2025-10-18,19:20:51,17052.08,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008483,A0251,2025-10-18,08:51:00,22210.19,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008528,A0251,2025-10-11,05:20:53,13078.58,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008558,A0251,2025-10-20,18:31:09,22855.97,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009558,A0251,2025-10-14,17:37:51,2724.91,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010858,A0251,2025-11-06,20:01:44,12535.83,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011803,A0251,2025-11-30,06:57:13,18340.29,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012004,A0251,2025-12-25,20:48:01,28715.07,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013430,A0251,2025-10-12,23:04:42,14513.65,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013539,A0251,2025-10-15,12:03:15,6946.9,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013734,A0251,2025-10-17,15:52:15,17078.14,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013992,A0251,2025-12-14,22:50:38,29078.0,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014338,A0251,2025-12-03,06:18:42,28354.78,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016465,A0251,2025-11-29,05:45:30,6650.07,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017314,A0251,2025-11-01,00:38:37,29852.17,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017321,A0251,2025-12-09,15:34:43,5952.66,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017912,A0251,2025-11-12,13:35:47,14834.05,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018300,A0251,2025-11-16,11:26:51,27682.21,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019599,A0251,2025-10-25,19:24:37,24814.39,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019747,A0251,2025-12-31,15:02:14,17626.2,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020120,A0251,2025-10-04,02:23:47,29854.73,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021147,A0251,2025-11-17,11:29:47,23538.46,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024245,A0251,2025-10-25,21:55:51,28281.88,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024806,A0251,2025-12-13,21:34:37,12632.3,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024876,A0251,2025-10-12,16:31:03,1706.55,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000168,A0255,2025-11-05,21:19:06,19452.34,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000379,A0255,2025-10-30,10:16:33,13503.31,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000979,A0255,2025-10-18,05:16:29,3925.65,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002452,A0255,2025-11-28,15:54:15,21384.11,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002931,A0255,2025-11-12,07:40:15,11238.11,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003383,A0255,2025-12-05,00:07:56,291.39,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003991,A0255,2025-11-16,20:22:14,18509.28,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005765,A0255,2025-10-28,14:38:26,8914.32,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006469,A0255,2025-12-08,15:12:09,18611.35,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006709,A0255,2025-11-26,15:58:26,18095.04,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008072,A0255,2025-12-15,20:19:24,21016.04,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008228,A0255,2025-10-15,16:12:34,6112.68,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008247,A0255,2025-11-07,13:12:01,13315.21,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008403,A0255,2025-12-25,17:47:24,15214.12,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008501,A0255,2025-12-02,23:23:35,9353.93,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008560,A0255,2025-12-02,20:29:11,20117.91,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009114,A0255,2025-10-03,10:44:09,24393.1,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009373,A0255,2025-11-08,12:07:46,838.67,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010936,A0255,2025-12-05,10:11:19,6979.08,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013358,A0255,2025-10-29,17:09:04,15842.06,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014256,A0255,2025-11-22,04:46:23,20743.48,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015407,A0255,2025-11-07,01:13:35,3904.56,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015918,A0255,2025-11-30,05:03:44,7398.09,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016302,A0255,2025-10-02,16:45:06,27567.61,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016605,A0255,2025-11-20,10:02:54,8924.17,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017008,A0255,2025-12-28,06:09:25,8847.78,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018047,A0255,2025-11-14,00:56:07,7800.96,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019785,A0255,2025-11-03,22:19:46,15382.53,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019925,A0255,2025-10-29,18:54:48,5521.35,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020414,A0255,2025-10-14,08:54:07,23811.35,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022317,A0255,2025-10-10,11:33:09,5550.05,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022952,A0255,2025-12-20,05:30:40,19958.78,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023742,A0255,2025-11-22,17:36:01,2717.78,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024439,A0255,2025-11-23,22:09:10,18388.87,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024906,A0255,2025-10-03,07:40:36,17390.39,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001114,A0256,2025-10-12,00:08:56,4484.72,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003045,A0256,2025-11-20,05:24:02,17231.81,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003096,A0256,2025-10-09,03:22:43,19269.29,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003191,A0256,2025-11-04,06:24:40,23738.54,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004124,A0256,2025-11-25,07:18:04,14756.72,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004127,A0256,2025-12-29,22:31:24,25611.67,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004654,A0256,2025-12-16,10:39:00,25951.57,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004887,A0256,2025-11-12,04:35:43,25344.76,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005107,A0256,2025-11-20,20:21:43,26605.89,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005595,A0256,2025-11-27,15:06:25,24843.3,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006881,A0256,2025-12-26,16:25:43,18806.91,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008674,A0256,2025-11-18,08:07:22,22037.61,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009151,A0256,2025-12-02,08:44:07,28673.72,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010109,A0256,2025-11-30,17:31:12,4020.3,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010448,A0256,2025-10-23,21:26:46,2165.81,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010944,A0256,2025-12-06,09:55:52,11617.19,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014844,A0256,2025-12-14,21:02:44,22186.62,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016308,A0256,2025-12-20,15:32:38,4600.46,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016517,A0256,2025-10-17,02:39:46,11709.94,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016671,A0256,2025-11-18,18:09:10,1211.19,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016835,A0256,2025-12-24,09:55:17,4269.56,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017037,A0256,2025-10-04,20:35:40,15707.19,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017875,A0256,2025-10-12,02:12:32,590.38,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018818,A0256,2025-12-03,08:47:25,2931.5,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018882,A0256,2025-12-23,00:01:24,22499.44,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019438,A0256,2025-10-06,21:38:51,5786.72,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019712,A0256,2025-10-13,15:53:06,22546.6,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020074,A0256,2025-12-12,09:22:51,19821.97,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020706,A0256,2025-10-15,21:56:33,8511.68,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022628,A0256,2025-10-06,17:32:09,17800.46,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022637,A0256,2025-10-19,07:49:28,14294.91,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022713,A0256,2025-11-28,08:21:26,1331.77,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023012,A0256,2025-11-09,09:29:44,4193.95,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023664,A0256,2025-10-15,22:21:11,18623.07,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023664,A0256,2025-10-15,22:21:11,18623.07,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023779,A0256,2025-12-26,21:21:33,1699.18,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024530,A0256,2025-10-25,07:43:41,8551.98,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004788,A0258,2025-12-18,08:59:35,15945.82,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016932,A0258,2025-12-18,08:45:19,25000.9,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T016932,A0258,2025-12-18,08:45:19,25000.9,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017206,A0260,2025-10-28,15:22:54,7602.68,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011731,A0261,2025-10-18,17:39:30,19958.03,Credit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T011731,A0261,2025-10-18,17:39:30,19958.03,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014492,A0263,2025-10-08,18:40:00,11565.06,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024682,A0263,2025-10-09,22:04:45,22859.07,Debit,Kolkata,R07,Medium Risk,Successful debit exceeds three times its historical average
+T007839,A0268,2025-11-22,12:00:10,10143.51,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000003,A0272,2025-10-18,06:36:20,14802.48,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014124,A0274,2025-10-23,22:49:49,269.27,Debit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T014124,A0274,2025-10-23,22:49:49,269.27,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016475,A0274,2025-10-30,23:20:01,19600.77,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023603,A0276,2025-11-14,22:23:29,13339.9,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008427,A0282,2025-11-11,03:28:11,28508.92,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001838,A0283,2025-11-02,04:54:51,9398.65,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002970,A0285,2025-11-22,13:16:56,20519.05,Debit,Chennai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T003408,A0285,2025-11-29,19:35:15,27665.22,Debit,Hyderabad,R07,Medium Risk,Successful debit exceeds three times its historical average
+T023205,A0285,2025-11-22,23:49:57,22863.73,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011472,A0288,2025-10-03,06:04:14,1212.4,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010290,A0289,2025-12-05,11:48:58,2907.48,Debit,Chennai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T010290,A0289,2025-12-05,11:48:58,2907.48,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023484,A0293,2025-10-04,01:32:25,24370.13,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014054,A0297,2025-12-18,17:59:23,10222.05,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002115,A0299,2025-11-13,17:25:16,2669.85,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005067,A0299,2025-12-03,23:17:51,13151.29,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012648,A0301,2025-10-11,10:14:54,5660.51,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000744,A0302,2025-11-30,09:10:12,11112.23,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001491,A0302,2025-10-03,01:34:13,26631.42,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001758,A0302,2025-11-23,18:49:22,16075.45,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002092,A0302,2025-11-07,20:26:43,28142.7,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005121,A0302,2025-10-10,17:45:02,25509.99,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005931,A0302,2025-12-21,11:43:59,15758.97,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007068,A0302,2025-12-16,16:41:15,16992.66,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008116,A0302,2025-12-13,17:39:31,25488.91,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008231,A0302,2025-12-27,03:20:46,16635.81,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008903,A0302,2025-12-18,18:42:01,16798.95,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009360,A0302,2025-12-20,20:44:24,6437.67,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010134,A0302,2025-11-22,01:00:50,15111.74,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010580,A0302,2025-12-15,13:21:42,28019.2,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010907,A0302,2025-12-20,17:28:01,19668.56,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011655,A0302,2025-11-04,19:34:23,27247.39,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012355,A0302,2025-12-19,23:07:09,2509.53,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014153,A0302,2025-10-08,01:32:57,26283.73,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014167,A0302,2025-10-08,01:54:12,22273.82,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014167,A0302,2025-10-08,01:54:12,22273.82,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014334,A0302,2025-12-10,11:25:19,2284.81,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014566,A0302,2025-11-17,10:22:55,182.01,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015823,A0302,2025-12-29,10:34:14,28164.55,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017533,A0302,2025-11-11,09:37:39,12211.94,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017608,A0302,2025-12-30,17:57:31,17911.13,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019052,A0302,2025-11-03,14:08:45,9201.68,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020410,A0302,2025-11-09,06:17:51,9893.88,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020581,A0302,2025-10-12,23:35:10,27758.39,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021713,A0302,2025-12-29,03:46:48,18072.23,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022390,A0302,2025-10-02,04:38:07,17911.65,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022924,A0302,2025-10-25,22:09:18,13075.88,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023808,A0302,2025-10-05,13:45:26,8532.91,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024197,A0302,2025-11-23,12:28:10,22600.46,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000733,A0303,2025-11-02,18:30:26,1254.33,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020708,A0305,2025-11-20,20:54:02,1703.58,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013362,A0308,2025-11-12,06:45:49,15571.31,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024923,A0314,2025-12-02,18:49:45,3973.36,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023243,A0315,2025-12-02,09:07:12,24508.54,Credit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T023243,A0315,2025-12-02,09:07:12,24508.54,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001246,A0316,2025-12-23,01:10:38,15392.05,Credit,Ahmedabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T001246,A0316,2025-12-23,01:10:38,15392.05,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007995,A0316,2025-10-07,14:41:25,25862.5,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000302,A0317,2025-11-28,13:51:34,11128.02,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000424,A0317,2025-11-18,18:37:32,3791.57,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000559,A0317,2025-11-23,02:55:09,23941.75,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000559,A0317,2025-11-23,02:55:09,23941.75,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001328,A0317,2025-12-04,16:29:15,7296.37,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001750,A0317,2025-11-09,16:15:55,17702.18,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003515,A0317,2025-12-19,23:37:09,9266.83,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004173,A0317,2025-11-03,06:22:25,6988.74,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004650,A0317,2025-10-31,17:09:38,10756.34,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005359,A0317,2025-11-03,12:01:37,15806.47,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006269,A0317,2025-10-20,16:15:43,16119.87,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006472,A0317,2025-11-10,04:10:37,2621.64,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007065,A0317,2025-10-18,04:21:39,4909.1,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009109,A0317,2025-12-26,18:44:45,29976.71,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009409,A0317,2025-10-09,18:52:44,23745.28,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009667,A0317,2025-10-25,02:22:37,8989.02,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010279,A0317,2025-11-02,21:33:50,18796.48,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011598,A0317,2025-12-09,09:58:58,19901.27,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014383,A0317,2025-10-31,09:33:54,24282.35,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015327,A0317,2025-10-07,21:51:01,8351.45,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015588,A0317,2025-10-08,08:02:30,27788.39,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016175,A0317,2025-12-27,01:53:26,19590.06,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018729,A0317,2025-11-06,00:23:30,8461.64,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018780,A0317,2025-11-27,08:27:34,11165.72,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018893,A0317,2025-10-31,14:10:33,10529.09,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019773,A0317,2025-10-20,04:01:22,27445.84,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019933,A0317,2025-10-18,10:37:37,21010.15,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020005,A0317,2025-11-19,09:52:51,14102.85,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020008,A0317,2025-11-23,02:14:19,19768.93,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020988,A0317,2025-12-22,00:27:51,13728.67,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022430,A0317,2025-12-11,08:44:02,15553.97,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023668,A0317,2025-10-12,00:14:27,12620.59,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000290,A0319,2025-10-07,02:26:14,2992.11,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001152,A0319,2025-12-06,09:58:10,18387.64,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003818,A0319,2025-11-29,06:08:52,17963.62,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004332,A0319,2025-11-01,23:51:57,27804.55,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004840,A0319,2025-11-13,09:45:28,1773.73,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006951,A0319,2025-10-02,14:47:55,5389.28,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T006951,A0319,2025-10-02,14:47:55,5389.28,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007573,A0319,2025-11-20,15:21:23,18598.7,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007610,A0319,2025-10-13,17:20:06,13372.27,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007899,A0319,2025-11-04,21:26:42,17019.86,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008055,A0319,2025-11-19,11:25:56,24107.48,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008444,A0319,2025-12-20,23:22:09,23787.8,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008958,A0319,2025-12-30,18:40:58,6820.85,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009861,A0319,2025-10-06,09:02:52,7942.64,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009861,A0319,2025-10-06,09:02:52,7942.64,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011780,A0319,2025-10-29,21:04:54,19196.51,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011867,A0319,2025-10-10,23:48:33,23216.37,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012694,A0319,2025-11-13,17:42:18,24960.0,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013101,A0319,2025-10-11,23:04:14,11038.87,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014234,A0319,2025-11-07,12:57:39,25324.9,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014771,A0319,2025-10-04,23:57:14,11118.18,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015672,A0319,2025-12-10,05:33:54,7409.16,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017404,A0319,2025-10-19,20:44:52,21091.95,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018751,A0319,2025-10-27,21:19:47,24503.96,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018802,A0319,2025-10-06,08:36:23,20129.54,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019295,A0319,2025-10-09,11:01:08,20817.16,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020979,A0319,2025-11-23,09:51:21,1072.62,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021412,A0319,2025-10-09,03:29:35,17115.34,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022520,A0319,2025-12-05,22:19:04,20072.05,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023266,A0319,2025-10-02,14:14:30,15143.34,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023297,A0319,2025-12-27,23:51:22,4908.76,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024297,A0319,2025-11-14,16:45:04,17678.13,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024507,A0319,2025-11-23,15:54:41,21783.69,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024718,A0319,2025-10-10,11:57:15,4734.79,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004300,A0325,2025-10-22,00:46:33,1666.31,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T021416,A0327,2025-12-27,05:51:45,11497.43,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002666,A0337,2025-11-18,13:34:36,7465.9,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009982,A0339,2025-11-07,11:04:10,2691.72,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024945,A0339,2025-11-02,11:08:44,7712.95,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010228,A0341,2025-10-22,14:36:47,9200.66,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017270,A0341,2025-10-22,14:18:45,29551.72,Debit,Ahmedabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T017270,A0341,2025-10-22,14:18:45,29551.72,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016180,A0348,2025-10-09,06:59:18,15746.67,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008524,A0350,2025-10-03,06:09:32,23752.16,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018990,A0350,2025-10-22,13:44:37,5565.3,Debit,Jaipur,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T018990,A0350,2025-10-22,13:44:37,5565.3,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019160,A0351,2025-10-21,19:28:54,24585.0,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T021230,A0351,2025-12-10,00:02:51,13765.35,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T006738,A0355,2025-11-20,16:54:39,20021.78,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020254,A0357,2025-12-10,16:24:57,10379.14,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012283,A0359,2025-10-21,09:27:19,27420.21,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014886,A0360,2025-11-29,20:24:49,21488.28,Debit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T014886,A0360,2025-11-29,20:24:49,21488.28,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005353,A0361,2025-10-19,15:57:55,29470.96,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002758,A0363,2025-11-28,05:24:25,21840.11,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013984,A0365,2025-10-18,17:29:10,21717.07,Debit,Chennai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T020387,A0365,2025-11-02,10:45:23,27308.43,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T003767,A0366,2025-10-30,19:44:31,24976.76,Debit,Pune,R07,Medium Risk,Successful debit exceeds three times its historical average
+T021628,A0367,2025-10-25,13:06:42,6456.37,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000310,A0369,2025-10-05,06:18:20,6053.77,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000380,A0369,2025-11-08,15:58:36,14174.33,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000408,A0369,2025-12-24,19:14:59,24245.98,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001687,A0369,2025-12-28,00:07:58,22539.25,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003172,A0369,2025-11-27,15:31:11,3837.18,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003412,A0369,2025-10-24,16:06:08,26305.38,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004674,A0369,2025-11-13,00:19:55,24866.72,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004897,A0369,2025-11-01,03:53:17,20565.01,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005032,A0369,2025-12-01,23:52:16,19484.89,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005130,A0369,2025-12-25,08:24:02,9705.92,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005130,A0369,2025-12-25,08:24:02,9705.92,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005244,A0369,2025-11-25,23:59:53,20183.63,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005264,A0369,2025-10-05,11:11:20,29825.68,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005824,A0369,2025-12-18,12:41:03,20703.97,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005831,A0369,2025-12-10,15:35:20,4249.59,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006444,A0369,2025-11-27,23:58:37,7895.66,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006707,A0369,2025-10-03,19:47:36,18565.47,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006720,A0369,2025-12-28,02:26:24,19762.06,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006748,A0369,2025-11-07,00:11:24,8355.06,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007072,A0369,2025-11-07,07:18:13,25239.52,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007350,A0369,2025-12-24,20:52:25,16513.24,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008063,A0369,2025-11-14,23:23:20,15410.92,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008659,A0369,2025-11-23,09:15:24,3675.21,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010374,A0369,2025-10-27,03:48:16,22564.74,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012350,A0369,2025-10-25,03:01:16,24615.44,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012838,A0369,2025-11-26,14:50:08,14906.46,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012857,A0369,2025-10-04,14:50:22,13555.86,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013486,A0369,2025-10-08,12:54:48,6042.98,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013665,A0369,2025-10-22,02:51:44,8061.72,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015431,A0369,2025-12-03,10:20:49,26392.3,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017122,A0369,2025-10-15,04:59:06,24927.91,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017599,A0369,2025-10-06,17:47:50,10505.18,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018609,A0369,2025-12-17,20:15:51,23702.85,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019606,A0369,2025-10-22,20:41:46,5382.28,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020239,A0369,2025-12-16,10:04:38,11559.41,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020610,A0369,2025-12-16,15:17:53,22227.45,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020896,A0369,2025-12-25,07:46:53,10207.15,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021549,A0369,2025-10-26,01:20:34,6577.36,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021677,A0369,2025-10-30,06:56:16,7354.9,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022529,A0369,2025-11-21,04:06:05,13432.88,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023005,A0369,2025-10-17,19:14:29,5182.07,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023180,A0369,2025-12-24,06:44:02,14325.15,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023513,A0369,2025-10-20,10:08:50,23476.36,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024511,A0369,2025-11-01,00:06:50,6026.9,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024776,A0369,2025-11-06,18:07:49,27299.11,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004193,A0376,2025-11-02,10:10:43,13710.93,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015674,A0377,2025-10-01,17:16:48,14340.18,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005235,A0378,2025-11-24,00:21:46,2361.6,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002279,A0380,2025-12-03,05:31:11,12835.2,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011175,A0380,2025-11-10,16:17:09,7452.36,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000564,A0383,2025-10-09,02:32:49,15227.68,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000613,A0383,2025-12-27,04:14:46,2021.56,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000673,A0383,2025-10-13,08:34:18,27007.38,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004134,A0383,2025-12-10,14:05:45,5196.02,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004279,A0383,2025-11-28,21:20:02,26864.14,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004304,A0383,2025-11-08,05:52:55,5435.18,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005284,A0383,2025-10-07,13:51:30,17456.27,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005481,A0383,2025-12-08,01:40:41,23983.12,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007153,A0383,2025-10-25,00:06:14,5110.3,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007677,A0383,2025-12-21,20:28:51,9087.02,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008084,A0383,2025-12-12,02:00:05,13543.78,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008345,A0383,2025-12-26,05:26:37,11831.01,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010883,A0383,2025-12-24,12:19:51,29578.04,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011335,A0383,2025-11-27,15:23:24,23547.35,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012179,A0383,2025-11-05,17:59:58,2365.01,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013000,A0383,2025-12-22,14:24:34,25410.34,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015002,A0383,2025-11-23,07:47:28,29998.71,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016002,A0383,2025-12-11,05:42:35,9980.55,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016516,A0383,2025-11-04,05:36:20,12160.35,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017170,A0383,2025-10-19,18:10:37,6635.8,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017345,A0383,2025-10-04,13:41:43,2308.67,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017676,A0383,2025-12-11,03:16:46,11720.05,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019593,A0383,2025-12-06,22:05:36,22438.63,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020429,A0383,2025-11-08,20:22:20,4261.38,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022398,A0383,2025-11-11,00:14:53,16066.06,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024815,A0383,2025-10-13,05:28:17,27386.5,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024981,A0383,2025-10-24,04:32:41,13248.84,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008273,A0384,2025-11-11,03:19:47,22335.96,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013199,A0389,2025-11-16,16:30:10,29253.63,Debit,Hyderabad,R07,Medium Risk,Successful debit exceeds three times its historical average
+T005726,A0390,2025-10-05,16:25:01,1933.08,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002264,A0393,2025-10-05,20:04:01,5265.47,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002679,A0393,2025-12-09,18:28:18,13858.92,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004130,A0393,2025-11-19,23:05:38,18260.45,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004452,A0393,2025-11-21,20:41:28,26585.27,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005388,A0393,2025-12-25,10:13:10,24972.2,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005723,A0393,2025-12-25,01:52:47,20902.44,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007772,A0393,2025-10-23,13:21:20,26475.25,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007933,A0393,2025-12-18,23:27:02,5559.68,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008878,A0393,2025-11-01,18:02:14,7227.77,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010106,A0393,2025-11-07,02:18:19,2855.58,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012268,A0393,2025-10-26,12:56:00,28427.98,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013579,A0393,2025-10-03,19:28:13,20384.81,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014646,A0393,2025-11-22,14:31:35,22206.35,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015111,A0393,2025-12-16,00:12:15,7496.86,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016971,A0393,2025-11-30,13:02:12,5140.96,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018181,A0393,2025-11-06,02:48:49,8719.47,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018335,A0393,2025-12-13,10:23:47,29231.51,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018427,A0393,2025-11-12,09:37:55,18202.41,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018458,A0393,2025-12-07,22:56:05,20778.27,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018958,A0393,2025-12-24,20:58:40,20265.83,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019701,A0393,2025-10-19,16:52:40,21199.69,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020794,A0393,2025-11-08,19:22:46,12178.77,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022379,A0393,2025-11-11,20:08:38,14215.94,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024826,A0393,2025-10-04,03:40:38,21686.2,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003391,A0396,2025-11-14,00:06:53,19851.41,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000014,A0399,2025-10-07,02:47:00,19337.89,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000459,A0399,2025-10-18,12:59:50,22264.78,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002009,A0399,2025-10-31,00:43:49,22527.29,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002554,A0399,2025-11-29,03:59:18,494.16,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003119,A0399,2025-11-01,23:09:32,10697.13,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004369,A0399,2025-11-09,10:42:59,10253.61,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005791,A0399,2025-11-01,15:09:08,8932.93,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006429,A0399,2025-10-14,08:40:04,14193.37,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006667,A0399,2025-11-03,23:59:16,16142.72,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006940,A0399,2025-11-13,05:06:07,14302.91,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007030,A0399,2025-10-30,16:19:20,22402.45,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009014,A0399,2025-11-12,19:28:40,27425.35,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009077,A0399,2025-11-05,00:11:38,19528.56,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009465,A0399,2025-11-23,08:10:11,14637.84,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010454,A0399,2025-12-21,11:48:55,8189.92,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010681,A0399,2025-12-31,23:41:24,17971.81,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011993,A0399,2025-10-04,05:33:17,21506.17,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012160,A0399,2025-10-25,02:29:10,21966.18,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012598,A0399,2025-12-05,20:46:41,18016.46,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013870,A0399,2025-11-10,00:43:46,14692.44,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015676,A0399,2025-11-15,17:48:54,15902.2,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016128,A0399,2025-11-30,09:18:44,20209.3,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018467,A0399,2025-11-22,13:19:41,21438.43,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019796,A0399,2025-12-07,14:37:43,19329.54,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020029,A0399,2025-11-06,10:19:58,12655.73,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021142,A0399,2025-10-02,05:41:47,11633.12,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021198,A0399,2025-12-27,09:46:19,390.45,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021323,A0399,2025-11-11,20:36:57,23300.82,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021358,A0399,2025-10-30,21:07:57,4018.3,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021479,A0399,2025-10-27,21:44:36,2528.71,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022681,A0399,2025-10-23,07:20:10,7863.16,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022772,A0399,2025-10-23,16:54:07,2863.97,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023326,A0399,2025-12-08,19:13:13,12247.25,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024174,A0399,2025-12-16,19:17:25,2811.66,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024796,A0399,2025-10-02,07:54:09,20214.75,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008122,A0400,2025-12-25,08:09:12,19800.6,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013681,A0402,2025-10-03,07:18:08,2819.24,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018531,A0404,2025-11-11,17:56:05,2103.46,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015356,A0409,2025-10-27,06:32:05,6939.71,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000610,A0410,2025-12-29,13:13:36,5271.49,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002049,A0410,2025-10-29,03:27:52,27061.78,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002411,A0410,2025-12-20,07:12:38,25227.96,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002413,A0410,2025-11-09,21:57:53,6007.81,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002420,A0410,2025-11-23,23:31:20,21332.46,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002819,A0410,2025-12-04,00:38:55,14096.92,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002943,A0410,2025-11-13,22:36:32,1512.2,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002943,A0410,2025-11-13,22:36:32,1512.2,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003402,A0410,2025-11-15,00:55:00,26316.74,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003970,A0410,2025-11-04,05:40:26,196.19,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006849,A0410,2025-10-20,02:38:14,19068.39,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007588,A0410,2025-10-23,06:57:31,9052.48,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008190,A0410,2025-11-29,06:22:36,21639.28,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009412,A0410,2025-11-18,09:48:12,1783.54,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009800,A0410,2025-10-18,19:27:47,24444.99,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010443,A0410,2025-12-18,18:56:58,29173.96,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011607,A0410,2025-12-17,00:55:50,23462.42,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012996,A0410,2025-11-29,17:24:30,28665.66,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013191,A0410,2025-10-22,13:12:36,7128.63,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015342,A0410,2025-12-23,07:09:52,16551.41,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015632,A0410,2025-12-22,05:43:37,14053.84,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015724,A0410,2025-10-05,20:43:23,22273.12,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016318,A0410,2025-10-13,07:26:41,24015.62,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016583,A0410,2025-11-07,17:45:22,10094.29,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017336,A0410,2025-11-17,22:25:29,26876.79,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017600,A0410,2025-12-02,01:40:24,4056.97,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018767,A0410,2025-12-20,16:30:03,28342.01,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019752,A0410,2025-12-07,05:59:32,19546.24,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020752,A0410,2025-11-13,22:23:22,7523.82,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020810,A0410,2025-11-12,15:23:07,25499.01,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021752,A0410,2025-11-08,08:12:33,27816.99,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021756,A0410,2025-12-11,13:13:06,14358.86,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024363,A0410,2025-11-27,14:35:22,24839.22,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004597,A0413,2025-11-18,16:10:20,1941.47,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010057,A0413,2025-10-28,03:36:57,23739.66,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014290,A0416,2025-12-05,06:00:54,28281.03,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T015170,A0417,2025-11-17,06:07:33,23758.34,Debit,Mumbai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T019216,A0417,2025-11-15,20:50:38,24558.88,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T021568,A0417,2025-11-30,22:36:59,10647.39,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T021568,A0417,2025-11-30,22:36:59,10647.39,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011297,A0418,2025-12-05,11:11:49,20904.2,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T006497,A0425,2025-10-29,21:56:11,17901.1,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023472,A0427,2025-12-19,11:46:15,2012.88,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012864,A0431,2025-10-21,14:13:48,15573.97,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005509,A0432,2025-10-13,19:41:28,2140.23,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003028,A0433,2025-10-28,12:19:17,9749.21,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022934,A0433,2025-10-15,17:13:57,13887.88,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005365,A0434,2025-11-04,12:21:55,28816.16,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T005365,A0434,2025-11-04,12:21:55,28816.16,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011717,A0434,2025-11-20,03:23:15,26475.54,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020315,A0434,2025-10-15,14:24:15,7597.98,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022087,A0436,2025-10-31,17:38:14,24198.06,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022636,A0436,2025-10-08,09:28:05,16919.85,Debit,Kochi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T022636,A0436,2025-10-08,09:28:05,16919.85,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015575,A0443,2025-10-29,00:09:14,29527.29,Debit,Jaipur,R07,Medium Risk,Successful debit exceeds three times its historical average
+T000137,A0445,2025-12-30,17:51:34,18840.08,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004998,A0445,2025-12-25,15:24:53,27354.47,Debit,Mumbai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T004998,A0445,2025-12-25,15:24:53,27354.47,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000853,A0446,2025-12-10,23:14:53,25039.48,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002202,A0446,2025-12-12,22:57:32,28676.04,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003039,A0446,2025-11-25,20:58:26,657.53,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003782,A0446,2025-12-15,14:29:28,11103.24,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003872,A0446,2025-11-06,20:44:38,21286.88,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005039,A0446,2025-10-17,03:41:45,24302.62,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005325,A0446,2025-10-14,02:15:08,9336.34,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005764,A0446,2025-11-21,05:02:40,29887.82,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007374,A0446,2025-12-12,11:51:21,14541.26,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008422,A0446,2025-10-02,19:17:43,8212.81,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008895,A0446,2025-11-28,16:59:36,11754.53,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009376,A0446,2025-10-14,18:56:30,18085.54,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009774,A0446,2025-10-15,23:17:15,16621.29,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011189,A0446,2025-10-15,12:54:59,10043.42,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011609,A0446,2025-11-26,05:43:01,18280.83,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012411,A0446,2025-10-15,18:33:59,15491.64,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012904,A0446,2025-10-11,15:02:27,16783.2,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013127,A0446,2025-11-09,00:22:01,24988.67,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013189,A0446,2025-12-03,00:04:23,7124.35,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013337,A0446,2025-10-19,10:55:13,6637.35,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014130,A0446,2025-10-09,01:29:39,19899.61,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014283,A0446,2025-12-16,15:40:17,15064.8,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014320,A0446,2025-10-27,14:57:11,29828.21,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014331,A0446,2025-11-05,16:56:34,909.76,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014734,A0446,2025-11-28,12:51:25,858.62,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014977,A0446,2025-12-06,16:30:39,22698.8,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015069,A0446,2025-10-03,22:09:03,28949.65,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015235,A0446,2025-11-01,16:20:59,21110.93,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017210,A0446,2025-10-12,15:58:59,22156.31,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017699,A0446,2025-10-09,05:56:43,8179.36,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019427,A0446,2025-11-16,09:57:56,4522.81,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019579,A0446,2025-10-26,05:48:48,14812.29,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019808,A0446,2025-12-23,20:06:36,7147.43,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020764,A0446,2025-10-28,12:16:04,7845.92,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021366,A0446,2025-10-10,11:14:44,3307.94,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021530,A0446,2025-12-09,01:32:09,10797.34,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021709,A0446,2025-12-28,16:18:12,6035.04,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022320,A0446,2025-12-27,09:53:05,4759.53,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023283,A0446,2025-12-19,12:53:02,23829.41,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024378,A0446,2025-12-25,21:24:37,23102.89,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024453,A0446,2025-10-22,05:45:44,13133.65,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017521,A0448,2025-11-12,08:33:32,5030.27,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008438,A0449,2025-12-18,16:39:00,21716.2,Debit,Mumbai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T015358,A0450,2025-10-26,08:16:55,28417.32,Debit,Kolkata,R07,Medium Risk,Successful debit exceeds three times its historical average
+T001106,A0454,2025-10-03,07:32:25,11640.52,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001692,A0454,2025-10-27,07:10:22,25448.95,Debit,Chennai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T007514,A0458,2025-11-07,22:28:53,26271.32,Debit,Pune,R07,Medium Risk,Successful debit exceeds three times its historical average
+T005174,A0462,2025-12-22,03:01:14,28344.74,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022264,A0464,2025-10-22,18:17:24,24774.05,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000570,A0466,2025-10-04,17:12:15,28461.16,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000660,A0466,2025-11-25,00:25:08,23790.98,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000870,A0466,2025-10-02,03:00:12,28801.64,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002027,A0466,2025-10-11,04:05:47,16609.28,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002075,A0466,2025-10-30,19:57:32,6986.6,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002464,A0466,2025-12-17,13:09:12,29634.88,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004539,A0466,2025-10-24,07:37:56,10327.84,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004823,A0466,2025-11-18,06:24:18,29197.48,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005961,A0466,2025-11-25,22:57:14,16901.62,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008292,A0466,2025-12-20,08:55:56,13745.74,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010930,A0466,2025-10-22,15:01:56,19978.11,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011025,A0466,2025-12-07,13:31:18,4000.74,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011439,A0466,2025-10-29,20:28:33,3774.76,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011534,A0466,2025-12-26,22:20:06,26607.2,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012743,A0466,2025-12-07,04:40:09,4487.68,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013213,A0466,2025-10-05,03:27:34,2458.32,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014433,A0466,2025-11-05,10:23:16,7847.43,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014931,A0466,2025-11-26,07:47:08,9571.41,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015167,A0466,2025-11-14,00:42:34,25111.64,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015266,A0466,2025-12-09,20:47:21,10022.03,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015280,A0466,2025-11-13,16:50:08,29523.49,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015448,A0466,2025-10-08,01:54:20,10778.43,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015675,A0466,2025-11-11,13:42:43,9894.05,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015948,A0466,2025-10-15,13:08:03,5764.73,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017637,A0466,2025-10-09,21:02:52,2624.49,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017792,A0466,2025-11-08,08:06:11,7002.07,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019865,A0466,2025-11-16,08:54:29,15049.3,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020003,A0466,2025-10-29,17:31:13,14272.03,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020715,A0466,2025-10-04,20:11:51,16013.13,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020901,A0466,2025-11-26,17:14:32,22946.36,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021861,A0466,2025-10-21,18:03:22,6821.66,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022494,A0466,2025-12-21,12:53:16,27913.91,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022930,A0466,2025-11-26,06:43:08,23638.87,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023621,A0466,2025-11-27,13:37:38,29733.45,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024636,A0466,2025-10-05,21:15:06,4480.01,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005779,A0468,2025-11-12,07:16:21,16119.67,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005732,A0473,2025-12-24,12:50:28,19033.59,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003299,A0474,2025-11-20,09:06:21,18147.68,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004500,A0474,2025-11-30,01:09:22,11483.73,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004551,A0474,2025-12-14,14:31:33,11289.76,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004664,A0474,2025-12-11,10:37:24,12597.2,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004740,A0474,2025-10-18,13:50:58,7492.69,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005414,A0474,2025-10-22,08:00:11,23736.55,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007810,A0474,2025-12-11,01:35:19,14859.29,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010702,A0474,2025-10-07,19:04:59,6278.67,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011058,A0474,2025-10-11,15:36:37,14272.12,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012542,A0474,2025-12-16,11:57:52,20191.44,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012678,A0474,2025-12-24,18:03:27,13879.25,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013131,A0474,2025-10-29,10:11:38,28912.18,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013554,A0474,2025-12-25,23:30:35,14146.45,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014140,A0474,2025-10-31,20:39:10,6569.35,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014533,A0474,2025-12-01,22:45:54,24648.41,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014742,A0474,2025-11-04,05:55:24,10839.1,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014754,A0474,2025-10-21,04:39:26,20056.72,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014928,A0474,2025-10-18,15:03:39,13523.67,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017169,A0474,2025-10-20,14:50:13,17928.01,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017926,A0474,2025-10-19,06:27:33,9693.96,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018232,A0474,2025-11-13,04:05:03,23445.43,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018844,A0474,2025-11-30,08:11:35,4817.46,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019285,A0474,2025-10-28,03:56:20,19043.18,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020707,A0474,2025-11-20,07:01:40,21877.69,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021341,A0474,2025-10-16,04:36:20,14955.22,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021436,A0474,2025-11-23,07:06:40,11604.88,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021741,A0474,2025-10-14,21:37:14,17641.52,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022709,A0474,2025-12-23,10:03:21,21135.46,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023284,A0474,2025-10-13,19:31:29,736.87,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024473,A0474,2025-10-15,01:02:04,10265.41,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001245,A0476,2025-12-03,02:59:54,27521.61,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001518,A0476,2025-10-02,00:47:46,29883.71,Debit,Mumbai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T001518,A0476,2025-10-02,00:47:46,29883.71,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010357,A0476,2025-11-30,02:38:10,19768.73,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007912,A0477,2025-11-23,03:11:09,8120.46,Credit,Kochi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T007912,A0477,2025-11-23,03:11:09,8120.46,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018417,A0480,2025-11-15,15:32:08,24432.47,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011561,A0483,2025-11-18,04:28:16,18698.16,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T021214,A0486,2025-12-04,10:23:44,10631.2,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000338,A0487,2025-10-11,13:08:44,28861.95,Debit,Delhi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T012773,A0488,2025-11-01,08:53:46,20686.61,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012099,A0489,2025-12-22,11:24:58,13488.06,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T012099,A0489,2025-12-22,11:24:58,13488.06,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000194,A0490,2025-10-30,03:58:01,3920.91,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002768,A0490,2025-12-01,10:05:26,10125.46,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002839,A0490,2025-12-05,05:19:07,1597.06,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003433,A0490,2025-10-13,09:55:39,27971.82,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004885,A0490,2025-10-01,22:03:22,3906.05,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005661,A0490,2025-12-07,03:34:31,23218.61,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006101,A0490,2025-10-03,07:14:29,14197.63,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007343,A0490,2025-12-12,18:32:05,29057.59,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010248,A0490,2025-11-12,02:28:16,23061.19,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010372,A0490,2025-11-16,08:06:07,25906.72,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011150,A0490,2025-10-23,07:16:24,13719.8,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013017,A0490,2025-12-31,12:48:23,28954.35,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013799,A0490,2025-12-26,22:28:10,8038.98,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014160,A0490,2025-11-23,18:39:29,3351.04,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014888,A0490,2025-10-07,07:44:44,8211.21,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015195,A0490,2025-10-01,08:21:15,6016.39,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015503,A0490,2025-11-13,11:02:18,15360.65,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016103,A0490,2025-12-08,10:35:26,20841.36,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016179,A0490,2025-10-23,01:38:07,24378.89,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017500,A0490,2025-11-03,18:56:20,24487.86,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018516,A0490,2025-12-12,06:38:41,26785.68,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018770,A0490,2025-10-04,13:09:03,28202.14,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019404,A0490,2025-10-14,12:44:08,6220.86,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022418,A0490,2025-12-22,22:50:05,14863.81,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002435,A0492,2025-10-15,20:21:53,19583.96,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004198,A0492,2025-11-15,02:52:27,3950.9,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014313,A0492,2025-12-06,10:43:53,2541.76,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020145,A0495,2025-10-14,22:03:07,25006.55,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008985,A0497,2025-10-17,12:51:38,17722.61,Debit,Chennai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T023393,A0498,2025-10-28,03:53:31,10644.83,Credit,Kochi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T006321,A0499,2025-10-13,17:48:46,2120.32,Debit,Ahmedabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T006321,A0499,2025-10-13,17:48:46,2120.32,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011852,A0503,2025-11-13,04:40:04,13036.12,Debit,Bengaluru,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T011852,A0503,2025-11-13,04:40:04,13036.12,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022671,A0505,2025-12-27,05:21:55,1519.25,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011087,A0507,2025-11-10,16:24:36,26399.11,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T011087,A0507,2025-11-10,16:24:36,26399.11,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003873,A0508,2025-10-30,01:15:07,20919.27,Debit,Mumbai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T008002,A0508,2025-11-18,09:24:49,28384.52,Debit,Jaipur,R07,Medium Risk,Successful debit exceeds three times its historical average
+T012347,A0508,2025-12-20,07:07:41,19753.98,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009371,A0509,2025-10-10,11:12:10,8104.09,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013567,A0511,2025-11-04,23:29:47,2886.79,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018287,A0512,2025-12-29,19:44:52,3897.85,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020149,A0515,2025-10-13,12:33:54,593.53,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004045,A0516,2025-12-19,18:32:20,9432.13,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013497,A0517,2025-10-26,02:31:31,2570.35,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019142,A0517,2025-10-26,01:43:03,25429.92,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015006,A0518,2025-10-21,12:30:09,29850.43,Debit,Chennai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T022841,A0518,2025-10-20,12:06:32,27573.14,Debit,Delhi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T017634,A0520,2025-10-07,11:43:46,24215.01,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007386,A0521,2025-11-24,17:24:32,23586.15,Credit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016207,A0521,2025-12-14,16:07:38,20099.36,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017746,A0524,2025-10-30,08:43:49,12196.83,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002894,A0527,2025-10-20,06:50:01,26190.17,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003720,A0527,2025-11-28,20:10:27,2823.78,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003763,A0527,2025-10-21,10:35:55,11077.32,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005370,A0527,2025-12-14,23:17:31,25614.24,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007207,A0527,2025-11-29,00:24:14,15082.68,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007360,A0527,2025-11-23,03:59:53,18740.56,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008066,A0527,2025-12-28,08:12:42,10858.83,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008120,A0527,2025-10-16,16:21:25,25250.67,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008294,A0527,2025-12-02,00:17:47,22041.25,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011355,A0527,2025-11-12,01:44:14,17307.8,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012264,A0527,2025-11-15,23:25:00,8972.26,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012936,A0527,2025-11-03,14:14:18,16959.09,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013267,A0527,2025-10-09,14:53:10,26873.26,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014029,A0527,2025-11-04,11:28:40,27496.03,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014815,A0527,2025-12-11,14:01:38,14205.01,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015706,A0527,2025-10-01,03:25:55,14585.91,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015812,A0527,2025-11-19,22:12:37,7659.98,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017545,A0527,2025-10-04,12:29:30,17420.29,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017645,A0527,2025-12-21,22:19:12,27266.13,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017755,A0527,2025-10-09,14:35:26,6137.7,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017854,A0527,2025-10-30,18:03:01,6920.55,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018146,A0527,2025-11-24,00:48:14,14840.15,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019530,A0527,2025-10-25,20:56:21,19073.77,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019856,A0527,2025-11-30,18:26:18,24473.87,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020226,A0527,2025-11-27,05:13:26,2084.79,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021203,A0527,2025-11-12,21:05:04,3524.7,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021986,A0527,2025-11-26,05:38:11,14647.33,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023096,A0527,2025-11-03,11:28:02,9368.49,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023222,A0527,2025-11-03,06:05:39,23594.53,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024096,A0527,2025-12-11,07:43:11,21720.12,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021219,A0529,2025-10-07,15:05:07,11136.6,Credit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T021219,A0529,2025-10-07,15:05:07,11136.6,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000319,A0532,2025-11-15,01:49:16,21403.36,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000446,A0532,2025-12-27,19:54:58,19808.81,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000592,A0532,2025-12-19,14:49:07,9592.38,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001387,A0532,2025-12-06,01:14:51,19927.28,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001948,A0532,2025-11-03,18:18:38,18945.89,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002176,A0532,2025-11-06,14:14:54,8821.56,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003253,A0532,2025-10-13,20:05:14,23475.45,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003812,A0532,2025-10-02,02:56:26,26291.54,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003964,A0532,2025-11-01,14:45:15,15127.02,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005485,A0532,2025-12-30,20:59:40,1028.46,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007571,A0532,2025-10-25,20:58:53,13386.43,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008417,A0532,2025-12-04,19:13:01,17600.73,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010308,A0532,2025-12-30,06:44:19,15780.5,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011589,A0532,2025-11-09,19:41:22,13803.57,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012169,A0532,2025-10-14,20:39:49,9046.72,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012800,A0532,2025-11-16,16:22:07,14795.87,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013318,A0532,2025-10-19,20:33:08,8954.82,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013574,A0532,2025-10-20,14:45:30,4957.97,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014084,A0532,2025-10-02,18:29:32,24822.57,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014741,A0532,2025-11-01,19:59:03,14450.0,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015619,A0532,2025-10-05,22:12:44,10128.83,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016343,A0532,2025-11-30,16:04:57,26030.72,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016400,A0532,2025-12-25,23:48:44,3573.07,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018151,A0532,2025-12-03,19:20:01,13881.83,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019324,A0532,2025-12-25,13:05:27,11597.44,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020796,A0532,2025-12-28,12:04:35,18648.23,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021252,A0532,2025-12-10,18:15:35,17600.22,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023868,A0532,2025-10-02,00:52:57,8903.36,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024779,A0532,2025-11-25,20:32:14,15780.73,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024976,A0532,2025-12-30,02:59:47,7890.51,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000723,A0534,2025-10-23,09:11:15,16633.67,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002362,A0536,2025-10-26,10:19:38,13765.39,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001832,A0538,2025-12-16,06:45:30,17228.24,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001842,A0538,2025-12-12,14:26:11,12701.66,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013932,A0540,2025-11-01,16:15:32,11877.2,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T001058,A0542,2025-10-02,05:18:35,11604.13,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001289,A0542,2025-12-17,13:25:39,22652.33,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001892,A0542,2025-12-18,06:24:09,2696.65,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001937,A0542,2025-10-16,15:23:43,20265.19,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002396,A0542,2025-10-17,01:53:10,12497.11,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003434,A0542,2025-10-13,02:57:56,26680.14,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005145,A0542,2025-12-16,21:20:30,21980.73,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005390,A0542,2025-11-11,04:20:33,18363.1,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005479,A0542,2025-10-20,09:17:25,4643.68,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005484,A0542,2025-11-23,00:58:03,20285.85,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005549,A0542,2025-12-05,15:37:24,9737.79,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005647,A0542,2025-10-14,10:08:21,17681.36,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006371,A0542,2025-11-18,08:27:10,3478.65,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008013,A0542,2025-11-16,12:50:26,10271.44,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009349,A0542,2025-10-23,05:55:24,13123.85,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010361,A0542,2025-10-09,22:13:26,14585.15,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010742,A0542,2025-11-21,13:17:28,17897.88,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011419,A0542,2025-12-17,15:05:59,5391.33,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012473,A0542,2025-10-05,20:37:36,27677.8,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013188,A0542,2025-11-10,08:23:39,5762.36,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013490,A0542,2025-11-06,21:46:34,7600.71,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014340,A0542,2025-11-22,11:24:38,14432.76,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014428,A0542,2025-11-18,10:53:59,14484.05,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014975,A0542,2025-12-14,12:33:52,21062.11,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016193,A0542,2025-10-07,10:47:55,19857.29,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016558,A0542,2025-12-28,06:57:40,28375.96,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016815,A0542,2025-10-02,21:37:56,4896.21,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017153,A0542,2025-11-12,15:23:35,5439.84,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017342,A0542,2025-10-24,19:24:54,23775.48,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018213,A0542,2025-10-19,16:18:47,27487.3,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019475,A0542,2025-10-08,16:54:56,16383.25,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019476,A0542,2025-11-20,10:42:46,29712.22,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020011,A0542,2025-10-17,13:08:46,29774.22,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020560,A0542,2025-10-17,21:22:00,29825.5,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021740,A0542,2025-11-22,21:49:41,5923.41,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022937,A0542,2025-12-08,13:16:49,6941.69,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024080,A0542,2025-12-22,04:06:09,28821.88,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024392,A0542,2025-12-31,03:39:37,14166.13,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014352,A0547,2025-11-20,22:35:39,17867.79,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024572,A0547,2025-11-22,06:36:49,27808.36,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T021180,A0551,2025-10-28,07:21:58,24062.32,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022148,A0553,2025-11-09,13:57:55,14096.06,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023483,A0553,2025-10-18,15:57:18,8267.79,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022766,A0554,2025-10-01,07:51:17,26426.11,Credit,Ahmedabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T022766,A0554,2025-10-01,07:51:17,26426.11,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010170,A0560,2025-12-24,18:55:31,13437.37,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020923,A0564,2025-11-10,18:10:31,27301.11,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008705,A0565,2025-12-16,05:16:43,16610.82,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012531,A0565,2025-11-19,11:54:32,23198.41,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000235,A0566,2025-10-31,07:36:03,22735.69,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012691,A0566,2025-10-29,18:18:05,25365.81,Debit,Delhi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T000792,A0567,2025-12-11,04:47:34,507.86,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003726,A0569,2025-10-13,02:33:32,1543.51,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002482,A0571,2025-10-02,13:57:30,3711.19,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015100,A0572,2025-11-29,21:35:31,6350.9,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T021820,A0573,2025-11-22,15:41:50,26669.88,Debit,Pune,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T021820,A0573,2025-11-22,15:41:50,26669.88,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022367,A0574,2025-11-02,17:54:54,26418.25,Debit,Ahmedabad,R07,Medium Risk,Successful debit exceeds three times its historical average
+T012067,A0577,2025-10-14,03:25:35,3125.81,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T013492,A0578,2025-11-01,04:00:13,10334.52,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T024968,A0579,2025-12-09,19:20:32,26782.65,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001396,A0581,2025-12-25,21:45:12,26973.39,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020478,A0582,2025-12-03,23:31:49,27978.47,Debit,Jaipur,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T020478,A0582,2025-12-03,23:31:49,27978.47,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022062,A0582,2025-10-28,21:08:30,7341.34,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016351,A0584,2025-10-26,10:16:03,10759.94,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020534,A0585,2025-10-01,05:30:57,24845.01,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014973,A0587,2025-10-07,10:17:31,1159.9,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020628,A0588,2025-12-18,12:18:41,13294.79,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T017784,A0589,2025-12-30,12:19:07,9358.18,Debit,Chennai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T017784,A0589,2025-12-30,12:19:07,9358.18,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024918,A0589,2025-11-05,01:05:16,24592.94,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016682,A0593,2025-11-11,22:00:50,2579.86,Debit,Pune,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T016682,A0593,2025-11-11,22:00:50,2579.86,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019849,A0594,2025-11-17,18:48:11,22865.68,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001658,A0597,2025-11-25,04:36:49,29870.55,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023545,A0597,2025-11-15,13:46:01,19520.32,Debit,Mumbai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T016479,A0599,2025-11-07,21:16:26,16782.38,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T019066,A0599,2025-11-23,08:17:54,28552.61,Debit,Kolkata,R07,Medium Risk,Successful debit exceeds three times its historical average
+T003413,A0600,2025-11-26,15:54:10,18832.58,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020962,A0603,2025-11-03,13:55:18,29399.97,Debit,Mumbai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T001216,A0604,2025-12-29,06:43:12,18482.61,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001526,A0604,2025-11-22,01:32:20,3159.91,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002633,A0604,2025-12-19,23:49:29,1999.48,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004023,A0604,2025-11-07,17:30:21,20063.39,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004073,A0604,2025-10-09,03:38:46,18236.61,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004073,A0604,2025-10-09,03:38:46,18236.61,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008079,A0604,2025-11-02,23:14:10,18927.81,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008178,A0604,2025-11-19,23:51:44,20785.53,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008297,A0604,2025-11-27,02:44:43,22502.7,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008448,A0604,2025-12-06,08:27:55,13617.31,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008728,A0604,2025-10-10,04:40:04,28637.12,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010172,A0604,2025-12-05,13:36:06,3621.29,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011760,A0604,2025-11-04,16:53:04,6979.7,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011931,A0604,2025-12-25,00:36:09,6077.69,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012446,A0604,2025-10-08,15:04:00,14686.35,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014039,A0604,2025-12-23,08:28:53,14998.73,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015885,A0604,2025-12-18,19:13:01,9205.96,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016265,A0604,2025-12-25,02:17:30,18158.77,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016994,A0604,2025-10-26,05:22:10,12677.74,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018087,A0604,2025-12-14,10:36:37,8220.46,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018225,A0604,2025-11-17,15:27:46,21496.1,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018707,A0604,2025-10-24,12:40:27,20501.48,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019123,A0604,2025-10-04,20:19:29,3976.01,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019319,A0604,2025-10-04,17:50:25,5480.7,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019366,A0604,2025-12-27,15:00:38,18919.91,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019625,A0604,2025-12-17,02:50:55,17566.27,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019718,A0604,2025-11-01,00:05:20,28448.13,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020272,A0604,2025-11-13,00:01:18,16921.83,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021859,A0604,2025-10-09,03:03:31,4422.67,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022922,A0604,2025-11-29,10:14:19,29627.6,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023344,A0604,2025-10-06,18:38:47,5309.9,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024577,A0604,2025-10-16,22:06:50,12622.12,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015980,A0605,2025-12-05,18:14:49,1584.33,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004709,A0607,2025-10-26,19:51:53,21967.13,Debit,Kolkata,R07,Medium Risk,Successful debit exceeds three times its historical average
+T018221,A0607,2025-11-18,21:45:56,26976.67,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024155,A0607,2025-12-30,09:56:59,3842.03,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T024735,A0607,2025-10-27,02:26:04,24029.03,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019547,A0610,2025-11-09,22:28:02,2943.01,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003567,A0612,2025-11-06,19:50:58,4634.82,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023252,A0616,2025-12-16,03:36:15,22772.17,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007210,A0617,2025-12-09,07:03:17,28666.67,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012000,A0619,2025-10-07,00:17:23,3458.93,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016874,A0619,2025-11-06,04:31:48,13993.52,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003937,A0622,2025-10-12,17:38:14,18064.98,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019557,A0622,2025-11-17,05:52:38,4455.57,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T006531,A0626,2025-11-08,18:47:49,22855.92,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018005,A0626,2025-10-28,06:40:45,24349.65,Debit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T018005,A0626,2025-10-28,06:40:45,24349.65,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002177,A0627,2025-10-01,11:15:10,15680.66,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T014267,A0628,2025-10-03,14:15:08,13594.16,Debit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016234,A0629,2025-11-13,02:19:17,28812.99,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015512,A0632,2025-10-11,15:41:41,18327.99,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016581,A0639,2025-10-11,15:06:45,21925.37,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003671,A0642,2025-11-08,17:01:14,29751.87,Debit,Mumbai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T019721,A0643,2025-11-02,09:07:43,5781.21,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001400,A0644,2025-11-09,00:37:11,28823.55,Debit,Pune,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T001400,A0644,2025-11-09,00:37:11,28823.55,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T006386,A0644,2025-12-25,07:14:17,4763.13,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019554,A0646,2025-12-17,04:41:01,13843.49,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T019554,A0646,2025-12-17,04:41:01,13843.49,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004854,A0648,2025-12-07,16:47:40,29727.64,Credit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005282,A0651,2025-10-26,22:41:54,832.93,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004031,A0653,2025-12-12,16:23:23,12788.04,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T010405,A0653,2025-12-29,18:02:20,29995.07,Debit,Kochi,R07,Medium Risk,Successful debit exceeds three times its historical average
+T008373,A0658,2025-12-29,08:00:37,3540.72,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000154,A0660,2025-11-09,10:43:17,8293.69,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000186,A0660,2025-10-28,11:19:50,1760.5,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000326,A0660,2025-10-08,14:07:25,27805.52,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000518,A0660,2025-12-30,17:57:25,7525.45,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000565,A0660,2025-10-06,12:57:22,7420.02,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001461,A0660,2025-11-01,08:41:29,1272.41,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001806,A0660,2025-10-03,17:21:43,20026.17,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002080,A0660,2025-11-20,14:24:14,29414.05,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002592,A0660,2025-10-10,02:08:12,18574.23,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002972,A0660,2025-10-17,06:41:34,1823.77,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003657,A0660,2025-12-21,02:50:52,759.35,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004832,A0660,2025-10-22,12:34:20,28002.53,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005909,A0660,2025-12-31,13:59:12,23654.14,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007807,A0660,2025-12-17,21:18:22,25434.11,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008925,A0660,2025-11-11,21:37:09,10165.65,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008925,A0660,2025-11-11,21:37:09,10165.65,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009013,A0660,2025-11-24,02:35:51,13951.92,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009876,A0660,2025-10-06,03:40:42,25533.11,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010156,A0660,2025-10-13,17:26:22,9705.5,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010969,A0660,2025-10-17,06:43:55,20524.5,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T010969,A0660,2025-10-17,06:43:55,20524.5,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010969,A0660,2025-10-17,06:43:55,20524.5,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011091,A0660,2025-10-27,23:30:07,6205.39,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012472,A0660,2025-11-17,06:05:16,10327.92,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014203,A0660,2025-10-05,03:16:57,28488.87,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015146,A0660,2025-11-18,16:21:23,6460.06,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015185,A0660,2025-11-24,03:08:04,15858.02,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015185,A0660,2025-11-24,03:08:04,15858.02,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017058,A0660,2025-11-11,21:23:00,19905.9,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017273,A0660,2025-10-28,20:03:52,28240.85,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019417,A0660,2025-10-11,15:09:43,29286.75,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020514,A0660,2025-11-25,06:31:30,29980.73,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020618,A0660,2025-10-10,19:11:11,18242.99,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020859,A0660,2025-10-16,04:28:05,18978.24,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021620,A0660,2025-11-03,11:21:41,19235.09,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021870,A0660,2025-10-14,15:18:25,17487.36,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021971,A0660,2025-10-07,20:17:18,19100.99,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022119,A0660,2025-12-02,06:58:40,27228.17,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022243,A0660,2025-11-07,15:28:12,7629.22,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022453,A0660,2025-12-02,15:54:42,20455.17,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023002,A0660,2025-10-07,23:42:31,29962.32,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024120,A0660,2025-11-30,11:06:55,17008.42,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024617,A0660,2025-10-25,19:38:54,25149.16,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024818,A0660,2025-11-04,03:29:26,26775.37,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000439,A0661,2025-12-08,05:29:45,17185.55,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001597,A0661,2025-11-14,22:55:55,26486.94,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002792,A0661,2025-12-10,23:40:18,20833.12,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003111,A0661,2025-12-04,04:15:38,25374.03,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003316,A0661,2025-10-31,06:27:47,13603.14,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004419,A0661,2025-12-20,20:02:57,6184.38,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004851,A0661,2025-10-12,23:22:06,1001.73,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005183,A0661,2025-11-11,09:32:06,783.24,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005783,A0661,2025-12-14,08:03:18,3365.49,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005955,A0661,2025-10-17,20:46:37,16023.14,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006157,A0661,2025-10-22,09:14:35,13417.48,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007009,A0661,2025-12-06,11:35:35,2440.16,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007232,A0661,2025-10-30,04:40:50,17186.8,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007460,A0661,2025-10-08,10:01:57,7603.36,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007812,A0661,2025-12-31,07:19:02,9441.37,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008508,A0661,2025-12-12,15:58:56,5656.36,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009562,A0661,2025-11-10,07:44:30,20236.18,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009901,A0661,2025-12-05,14:44:33,6772.49,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010025,A0661,2025-11-27,04:40:13,1550.96,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010834,A0661,2025-10-04,04:37:37,3487.45,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011245,A0661,2025-11-01,22:34:45,28613.27,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012961,A0661,2025-12-27,19:49:17,16977.44,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013594,A0661,2025-10-25,15:50:31,29090.46,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014926,A0661,2025-10-11,12:04:09,22404.41,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015335,A0661,2025-10-28,19:23:57,19850.72,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016090,A0661,2025-10-29,08:49:57,22889.8,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016106,A0661,2025-10-11,21:03:32,20854.15,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016292,A0661,2025-10-14,09:57:02,22532.27,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016473,A0661,2025-11-03,09:32:12,26568.11,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016500,A0661,2025-11-28,11:59:19,17558.09,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016539,A0661,2025-11-09,15:31:20,15829.42,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018605,A0661,2025-12-08,06:20:28,17490.18,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018605,A0661,2025-12-08,06:20:28,17490.18,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020513,A0661,2025-12-28,23:25:14,27070.22,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020681,A0661,2025-11-05,08:43:38,26441.65,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021866,A0661,2025-10-08,03:13:14,18324.48,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023061,A0661,2025-12-13,22:45:36,1811.17,Credit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023232,A0661,2025-11-10,22:14:35,25040.44,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023400,A0661,2025-11-14,06:05:14,26981.87,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023411,A0661,2025-11-29,17:53:08,6527.98,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024035,A0661,2025-10-10,19:13:44,15603.8,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019572,A0662,2025-11-21,08:57:48,17888.85,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T022911,A0667,2025-11-10,15:29:37,18105.05,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012217,A0668,2025-12-12,16:59:38,24553.19,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004631,A0671,2025-12-16,23:42:29,10818.01,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012679,A0673,2025-10-12,01:31:16,28251.96,Debit,Mumbai,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T012679,A0673,2025-10-12,01:31:16,28251.96,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T016115,A0673,2025-12-29,08:10:42,28386.74,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T020160,A0673,2025-11-27,20:10:07,25752.58,Credit,Jaipur,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T020160,A0673,2025-11-27,20:10:07,25752.58,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000098,A0676,2025-11-19,20:29:35,14125.56,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000600,A0676,2025-10-06,00:35:00,28055.78,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000605,A0676,2025-11-25,01:53:25,25658.79,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000818,A0676,2025-10-20,16:03:52,4657.41,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T000991,A0676,2025-10-30,05:37:58,29221.31,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T001077,A0676,2025-12-18,23:54:48,9989.45,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002317,A0676,2025-12-12,00:34:53,27081.33,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002317,A0676,2025-12-12,00:34:53,27081.33,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002398,A0676,2025-11-26,06:13:29,28547.14,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002716,A0676,2025-10-16,15:56:39,4370.47,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004505,A0676,2025-11-15,16:25:58,6478.87,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T004984,A0676,2025-12-05,08:35:35,23965.03,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005374,A0676,2025-11-19,14:24:11,7755.22,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005747,A0676,2025-12-24,16:05:11,12525.49,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005889,A0676,2025-12-05,06:03:25,19902.55,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006266,A0676,2025-12-13,01:14:26,10643.76,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006587,A0676,2025-10-18,04:11:29,3900.16,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007288,A0676,2025-12-16,00:54:18,28560.38,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007512,A0676,2025-12-25,23:01:39,13917.34,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008114,A0676,2025-12-12,00:03:32,29479.98,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008867,A0676,2025-10-19,10:11:21,2517.95,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009742,A0676,2025-11-12,02:32:55,14488.27,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010938,A0676,2025-12-27,12:25:42,5006.48,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013772,A0676,2025-12-17,11:10:00,11259.69,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013819,A0676,2025-12-12,14:29:34,20078.26,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014434,A0676,2025-11-17,16:13:51,8092.85,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016418,A0676,2025-11-19,05:03:26,25417.17,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017080,A0676,2025-10-24,07:38:52,9288.27,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017427,A0676,2025-12-25,15:34:13,5390.02,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017496,A0676,2025-11-18,06:45:23,20637.34,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T017866,A0676,2025-11-14,23:33:26,4007.25,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018398,A0676,2025-12-12,21:30:53,27684.31,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018620,A0676,2025-12-02,15:38:50,24291.04,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019353,A0676,2025-12-24,21:32:44,6513.74,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020558,A0676,2025-12-27,06:14:43,19271.03,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020951,A0676,2025-11-29,22:57:57,7599.58,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021024,A0676,2025-11-16,06:09:12,25686.27,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021926,A0676,2025-10-11,09:29:59,25750.39,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023543,A0676,2025-11-26,17:21:58,25687.95,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023567,A0677,2025-11-02,11:12:24,5654.6,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018034,A0682,2025-10-17,06:00:49,21534.52,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019079,A0683,2025-10-31,09:42:21,22460.07,Debit,Kochi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T019079,A0683,2025-10-31,09:42:21,22460.07,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T001506,A0684,2025-12-22,17:47:16,18051.73,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T019989,A0687,2025-11-27,12:23:10,29131.99,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010523,A0688,2025-11-02,16:22:01,28967.23,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T005150,A0692,2025-10-12,09:47:55,9964.04,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T005519,A0692,2025-12-10,12:23:59,8784.57,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006303,A0692,2025-10-14,15:14:10,20136.83,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006713,A0692,2025-12-03,08:00:17,2511.73,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T007103,A0692,2025-12-21,10:07:43,19058.52,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008196,A0692,2025-10-21,06:12:23,25857.37,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008585,A0692,2025-12-21,19:44:22,12009.16,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009579,A0692,2025-11-03,16:47:58,5614.21,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010029,A0692,2025-12-14,02:28:54,25464.64,Credit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010567,A0692,2025-12-31,10:42:24,17806.03,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011279,A0692,2025-12-17,21:19:18,13818.07,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T011484,A0692,2025-10-02,06:28:52,15632.11,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012085,A0692,2025-11-24,07:42:24,13619.38,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013063,A0692,2025-11-12,13:58:54,6126.75,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T014003,A0692,2025-12-02,01:06:20,8141.09,Credit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015909,A0692,2025-10-22,23:16:32,22159.95,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016213,A0692,2025-11-23,22:43:40,15645.39,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016512,A0692,2025-12-28,11:13:53,20927.56,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018104,A0692,2025-10-15,08:22:21,17842.18,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019831,A0692,2025-12-25,20:57:28,16555.12,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019990,A0692,2025-11-16,20:16:31,17715.87,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020658,A0692,2025-11-08,14:48:55,4793.0,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020742,A0692,2025-12-21,19:12:23,20510.86,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021641,A0692,2025-10-29,20:00:49,15313.46,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021831,A0692,2025-11-10,20:47:00,8803.99,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021929,A0692,2025-10-21,20:30:29,10707.25,Credit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021999,A0692,2025-12-19,11:53:28,15836.37,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022245,A0692,2025-12-14,10:06:24,11175.14,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T022496,A0692,2025-11-07,02:16:05,26899.62,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T023924,A0692,2025-10-21,13:06:30,3952.47,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024626,A0692,2025-12-08,18:51:34,20315.78,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024714,A0692,2025-12-25,18:43:21,22822.73,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016840,A0697,2025-10-15,21:45:44,23527.19,Debit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009259,A0698,2025-11-23,07:11:49,13495.06,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T007006,A0701,2025-10-28,04:47:45,20651.23,Credit,Delhi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T007006,A0701,2025-10-28,04:47:45,20651.23,Credit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023246,A0701,2025-11-08,07:55:49,3964.31,Credit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004563,A0702,2025-12-12,09:44:14,26568.75,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018008,A0702,2025-10-17,07:40:12,29431.14,Debit,Kolkata,R07,Medium Risk,Successful debit exceeds three times its historical average
+T019115,A0703,2025-10-22,01:34:26,6740.89,Debit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T010518,A0704,2025-10-12,06:11:57,14405.09,Debit,Jaipur,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T009124,A0706,2025-12-31,04:33:55,12029.51,Debit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008049,A0707,2025-10-23,21:13:17,14297.52,Debit,Pune,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T008049,A0707,2025-10-23,21:13:17,14297.52,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012213,A0709,2025-12-29,07:43:32,4979.24,Credit,Jaipur,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003312,A0711,2025-11-16,17:30:32,23937.79,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T004144,A0711,2025-12-02,01:35:38,29884.71,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003693,A0712,2025-10-23,20:29:18,13225.37,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T008772,A0714,2025-10-15,08:53:16,19800.1,Credit,Pune,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T008772,A0714,2025-10-15,08:53:16,19800.1,Credit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023964,A0714,2025-12-05,15:37:18,19811.16,Credit,Bengaluru,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T012048,A0716,2025-10-22,06:17:44,20142.76,Debit,Kochi,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T012048,A0716,2025-10-22,06:17:44,20142.76,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T023488,A0716,2025-10-04,12:00:42,12222.68,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T009673,A0717,2025-11-04,22:04:00,25847.51,Debit,Ahmedabad,R07,Medium Risk,Successful debit exceeds three times its historical average
+T019885,A0722,2025-11-09,16:57:47,24143.54,Debit,Hyderabad,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T019885,A0722,2025-11-09,16:57:47,24143.54,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T015276,A0724,2025-12-19,23:19:58,517.07,Debit,Pune,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000874,A0725,2025-11-27,07:09:22,15495.4,Debit,Jaipur,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T001335,A0725,2025-11-11,00:08:35,28746.15,Debit,Delhi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000807,A0726,2025-11-16,21:27:46,25773.72,Debit,Kochi,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000093,A0730,2025-11-23,12:11:09,24097.15,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T011592,A0730,2025-12-13,13:09:26,11552.09,Debit,Hyderabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T003184,A0731,2025-11-01,00:07:12,29841.35,Debit,Chennai,R07,Medium Risk,Successful debit exceeds three times its historical average
+T021454,A0734,2025-11-21,06:52:10,16099.57,Debit,Kolkata,R02,Low Risk,Transaction occurred within 10 minutes of previous account transaction
+T021454,A0734,2025-11-21,06:52:10,16099.57,Debit,Kolkata,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T018671,A0736,2025-12-26,21:24:17,1513.22,Credit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T002425,A0742,2025-12-12,12:37:11,28701.86,Credit,Chennai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000103,A0743,2025-10-10,13:57:15,27622.27,Credit,Ahmedabad,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T000945,A0745,2025-11-04,08:43:29,9528.86,Credit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003135,A0745,2025-10-29,22:27:03,24970.91,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003630,A0745,2025-10-15,19:06:05,10198.76,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003670,A0745,2025-12-19,06:54:38,2913.6,Debit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003899,A0745,2025-10-27,21:43:48,29990.02,Debit,Kolkata,R06,High Risk,Transaction belongs to an inactive or blocked account
+T003903,A0745,2025-11-02,19:42:53,27778.92,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T006704,A0745,2025-10-05,14:12:40,11835.65,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T008877,A0745,2025-12-23,07:34:00,21294.62,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009645,A0745,2025-12-04,02:33:21,16735.64,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T009898,A0745,2025-11-18,16:31:09,4733.2,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T010223,A0745,2025-11-02,05:51:58,8969.33,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T012080,A0745,2025-12-09,16:38:11,6764.95,Debit,Ahmedabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T013905,A0745,2025-10-25,09:54:54,23093.51,Debit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015437,A0745,2025-12-28,08:17:32,16854.79,Credit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T015571,A0745,2025-10-08,06:56:29,13553.68,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016076,A0745,2025-10-25,20:54:51,1217.72,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016520,A0745,2025-12-20,14:22:22,23875.14,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T016655,A0745,2025-11-26,17:52:41,16563.17,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018135,A0745,2025-11-02,16:04:38,26846.71,Debit,Mumbai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T018495,A0745,2025-10-09,13:01:04,10712.88,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T019742,A0745,2025-12-21,19:12:13,4471.31,Credit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020119,A0745,2025-12-25,21:10:24,19345.11,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020358,A0745,2025-11-03,17:19:57,26382.63,Debit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T020760,A0745,2025-12-21,00:35:27,5061.55,Credit,Kochi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021634,A0745,2025-12-10,10:45:48,11740.52,Credit,Hyderabad,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021707,A0745,2025-12-13,18:50:02,27503.48,Debit,Delhi,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021832,A0745,2025-11-10,16:43:04,2947.06,Debit,Chennai,R06,High Risk,Transaction belongs to an inactive or blocked account
+T021907,A0745,2025-12-17,17:42:28,11701.2,Debit,Jaipur,R06,High Risk,Transaction belongs to an inactive or blocked account
+T024908,A0745,2025-10-01,09:29:52,22972.89,Credit,Pune,R06,High Risk,Transaction belongs to an inactive or blocked account
+T002084,A0747,2025-10-22,23:36:40,24192.73,Debit,Mumbai,R04,High Risk,Transactions occurred more than 300 km apart within 60 minutes
+T025022,A0748,2025-12-24,10:05:00,1500.0,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
+T025021,A0750,2025-12-24,10:00:00,2000.0,Debit,Bengaluru,R06,High Risk,Transaction belongs to an inactive or blocked account
